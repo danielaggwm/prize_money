@@ -211,17 +211,17 @@
     },
     {
         "rank": 31,
+        "player": "Ekaterina Alexandrova",
+        "age": 32,
+        "country": "RUS",
+        "points": 1706
+    },
+    {
+        "rank": 32,
         "player": "Ann Li",
         "age": 26,
         "country": "USA",
         "points": 1681
-    },
-    {
-        "rank": 32,
-        "player": "Ekaterina Alexandrova",
-        "age": 32,
-        "country": "RUS",
-        "points": 1641
     },
     {
         "rank": 33,
@@ -331,7 +331,7 @@
     {
         "rank": 48,
         "player": "Barbora Krejcikova",
-        "age": 30,
+        "age": 31,
         "country": "CZE",
         "points": 1133
     },
@@ -387,7 +387,7 @@
     {
         "rank": 56,
         "player": "Clara Tauson",
-        "age": 23,
+        "age": 24,
         "country": "DEN",
         "points": 1074
     },
@@ -471,23 +471,23 @@
     {
         "rank": 68,
         "player": "Camila Osorio",
-        "age": 24,
+        "age": 25,
         "country": "COL",
         "points": 953
     },
     {
         "rank": 69,
+        "player": "Maria Timofeeva",
+        "age": 23,
+        "country": "UZB",
+        "points": 938
+    },
+    {
+        "rank": 70,
         "player": "Kaitlin Quevedo",
         "age": 20,
         "country": "ESP",
         "points": 937
-    },
-    {
-        "rank": 70,
-        "player": "Maria Timofeeva",
-        "age": 23,
-        "country": "UZB",
-        "points": 932
     },
     {
         "rank": 71,
@@ -638,31 +638,31 @@
     },
     {
         "rank": 92,
+        "player": "Shuai Zhang",
+        "age": 37,
+        "country": "CHN",
+        "points": 815
+    },
+    {
+        "rank": 93,
         "player": "Sinja Kraus",
         "age": 24,
         "country": "AUT",
         "points": 814
     },
     {
-        "rank": 93,
+        "rank": 94,
         "player": "Darja Vidmanova",
         "age": 23,
         "country": "CZE",
         "points": 812
     },
     {
-        "rank": 94,
+        "rank": 95,
         "player": "Taylah Preston",
         "age": 21,
         "country": "AUS",
         "points": 808
-    },
-    {
-        "rank": 95,
-        "player": "Shuai Zhang",
-        "age": 37,
-        "country": "CHN",
-        "points": 791
     },
     {
         "rank": 96,
@@ -750,59 +750,59 @@
     },
     {
         "rank": 108,
+        "player": "Lisa Pigato",
+        "age": 23,
+        "country": "ITA",
+        "points": 700
+    },
+    {
+        "rank": 109,
         "player": "Mccartney Kessler",
         "age": 27,
         "country": "USA",
         "points": 699
     },
     {
-        "rank": 109,
+        "rank": 110,
         "player": "Petra Marcinko",
         "age": 21,
         "country": "CRO",
         "points": 698
     },
     {
-        "rank": 110,
+        "rank": 111,
         "player": "Lucrezia Stefanini",
         "age": 28,
         "country": "ITA",
         "points": 696
     },
     {
-        "rank": 111,
+        "rank": 112,
         "player": "Hanne Vandewinkel",
         "age": 22,
         "country": "BEL",
         "points": 690
     },
     {
-        "rank": 112,
+        "rank": 113,
         "player": "Julia Grabher",
         "age": 30,
         "country": "AUT",
         "points": 685
     },
     {
-        "rank": 113,
+        "rank": 114,
         "player": "Renata Zarazua",
         "age": 29,
         "country": "MEX",
         "points": 685
     },
     {
-        "rank": 114,
+        "rank": 115,
         "player": "Laura Samson",
         "age": 18,
         "country": "CZE",
         "points": 684
-    },
-    {
-        "rank": 115,
-        "player": "Lisa Pigato",
-        "age": 23,
-        "country": "ITA",
-        "points": 679
     },
     {
         "rank": 116,
@@ -834,176 +834,176 @@
     },
     {
         "rank": 120,
+        "player": "Joanna Garland",
+        "age": 25,
+        "country": "TPE",
+        "points": 649
+    },
+    {
+        "rank": 121,
         "player": "Tatiana Prozorova",
         "age": 23,
         "country": "RUS",
         "points": 648
     },
     {
-        "rank": 121,
+        "rank": 122,
         "player": "Veronika Podrez",
         "age": 19,
         "country": "UKR",
         "points": 648
     },
     {
-        "rank": 122,
+        "rank": 123,
         "player": "Oksana Selekhmeteva",
         "age": 23,
         "country": "ESP",
         "points": 647
     },
     {
-        "rank": 123,
+        "rank": 124,
         "player": "Mia Pohankova",
         "age": 18,
         "country": "SVK",
         "points": 645
     },
     {
-        "rank": 124,
+        "rank": 125,
         "player": "Clara Burel",
         "age": 25,
         "country": "FRA",
         "points": 637
     },
     {
-        "rank": 125,
+        "rank": 126,
         "player": "Kayla Day",
         "age": 27,
         "country": "USA",
         "points": 635
     },
     {
-        "rank": 126,
+        "rank": 127,
         "player": "Alexandra Shubladze",
         "age": 21,
         "country": "RUS",
         "points": 625
     },
     {
-        "rank": 127,
+        "rank": 128,
         "player": "Elvina Kalieva",
         "age": 23,
         "country": "USA",
         "points": 624
     },
     {
-        "rank": 128,
+        "rank": 129,
         "player": "Mary Stoiana",
         "age": 23,
         "country": "USA",
         "points": 616
     },
     {
-        "rank": 129,
+        "rank": 130,
         "player": "Elizara Yaneva",
         "age": 19,
         "country": "BUL",
         "points": 615
     },
     {
-        "rank": 130,
+        "rank": 131,
         "player": "Julia Riera",
         "age": 24,
         "country": "ARG",
         "points": 607
     },
     {
-        "rank": 131,
+        "rank": 132,
         "player": "Lucia Bronzetti",
         "age": 28,
         "country": "ITA",
         "points": 603
     },
     {
-        "rank": 132,
+        "rank": 133,
         "player": "Marina Bassols Ribera",
         "age": 27,
         "country": "ESP",
         "points": 599
     },
     {
-        "rank": 133,
+        "rank": 134,
         "player": "Rebeka Masarova",
         "age": 27,
         "country": "SUI",
         "points": 592
     },
     {
-        "rank": 134,
+        "rank": 135,
         "player": "Guiomar Maristany Zuleta De Reales",
         "age": 27,
         "country": "ESP",
         "points": 591
     },
     {
-        "rank": 135,
+        "rank": 136,
         "player": "Robin Montgomery",
         "age": 22,
         "country": "USA",
         "points": 584
     },
     {
-        "rank": 136,
+        "rank": 137,
         "player": "Dominika Salkova",
         "age": 22,
         "country": "CZE",
         "points": 572
     },
     {
-        "rank": 137,
-        "player": "Joanna Garland",
+        "rank": 138,
+        "player": "Alice Tubello",
         "age": 25,
-        "country": "TPE",
-        "points": 569
+        "country": "FRA",
+        "points": 567
     },
     {
-        "rank": 138,
+        "rank": 139,
         "player": "Andrea Lazaro Garcia",
         "age": 32,
         "country": "ESP",
         "points": 566
     },
     {
-        "rank": 139,
+        "rank": 140,
         "player": "Katie Swan",
         "age": 27,
         "country": "GBR",
         "points": 565
     },
     {
-        "rank": 140,
+        "rank": 141,
         "player": "Teodora Kostovic",
         "age": 19,
         "country": "SRB",
         "points": 562
     },
     {
-        "rank": 141,
+        "rank": 142,
         "player": "Simona Waltert",
         "age": 26,
         "country": "SUI",
         "points": 561
     },
     {
-        "rank": 142,
+        "rank": 143,
         "player": "Jeline Vandromme",
         "age": 19,
         "country": "BEL",
         "points": 555
     },
     {
-        "rank": 143,
-        "player": "Alice Tubello",
-        "age": 25,
-        "country": "FRA",
-        "points": 543
-    },
-    {
         "rank": 144,
         "player": "Carol Young Suh Lee",
-        "age": 24,
+        "age": 25,
         "country": "USA",
         "points": 539
     },
@@ -1068,7 +1068,7 @@
         "player": "Jil Teichmann",
         "age": 29,
         "country": "SUI",
-        "points": 507
+        "points": 508
     },
     {
         "rank": 154,
@@ -1149,185 +1149,185 @@
     },
     {
         "rank": 165,
+        "player": "Greet Minnen",
+        "age": 29,
+        "country": "BEL",
+        "points": 460
+    },
+    {
+        "rank": 166,
         "player": "Gabriela Knutson",
         "age": 29,
         "country": "CZE",
         "points": 460
     },
     {
-        "rank": 166,
+        "rank": 167,
         "player": "Aliona Falei",
         "age": 22,
         "country": "BLR",
         "points": 453
     },
     {
-        "rank": 167,
+        "rank": 168,
         "player": "Susan Bandecchi",
         "age": 28,
         "country": "SUI",
         "points": 451
     },
     {
-        "rank": 168,
+        "rank": 169,
         "player": "Yue Yuan",
         "age": 28,
         "country": "CHN",
         "points": 449
     },
     {
-        "rank": 169,
+        "rank": 170,
         "player": "Anastasiia Sobolieva",
         "age": 22,
         "country": "UKR",
         "points": 447
     },
     {
-        "rank": 170,
+        "rank": 171,
         "player": "Sofia Costoulas",
         "age": 21,
         "country": "BEL",
         "points": 442
     },
     {
-        "rank": 171,
+        "rank": 172,
         "player": "Emiliana Arango",
         "age": 26,
         "country": "COL",
         "points": 441
     },
     {
-        "rank": 172,
+        "rank": 173,
+        "player": "Vendula Valdmannova",
+        "age": 19,
+        "country": "CZE",
+        "points": 441
+    },
+    {
+        "rank": 174,
         "player": "Nadia Podoroska",
         "age": 29,
         "country": "ARG",
         "points": 439
     },
     {
-        "rank": 173,
+        "rank": 175,
         "player": "Linda Fruhvirtova",
         "age": 21,
         "country": "CZE",
         "points": 438
     },
     {
-        "rank": 174,
+        "rank": 176,
         "player": "Eva Lys",
         "age": 24,
         "country": "GER",
         "points": 438
     },
     {
-        "rank": 175,
+        "rank": 177,
+        "player": "Sara Sorribes Tormo",
+        "age": 30,
+        "country": "ESP",
+        "points": 434
+    },
+    {
+        "rank": 178,
+        "player": "Mia Ristic",
+        "age": 20,
+        "country": "SRB",
+        "points": 434
+    },
+    {
+        "rank": 179,
         "player": "Madison Brengle",
         "age": 36,
         "country": "USA",
         "points": 430
     },
     {
-        "rank": 176,
+        "rank": 180,
         "player": "Polina Iatcenko",
         "age": 23,
         "country": "RUS",
         "points": 428
     },
     {
-        "rank": 177,
-        "player": "Vendula Valdmannova",
-        "age": 19,
-        "country": "CZE",
-        "points": 427
-    },
-    {
-        "rank": 178,
+        "rank": 181,
         "player": "Storm Hunter",
         "age": 32,
         "country": "AUS",
         "points": 425
     },
     {
-        "rank": 179,
+        "rank": 182,
         "player": "Irene Burillo",
         "age": 29,
         "country": "ESP",
         "points": 425
     },
     {
-        "rank": 180,
-        "player": "Mia Ristic",
-        "age": 20,
-        "country": "SRB",
-        "points": 423
+        "rank": 183,
+        "player": "Ekaterine Gorgodze",
+        "age": 35,
+        "country": "GEO",
+        "points": 424
     },
     {
-        "rank": 181,
+        "rank": 184,
         "player": "Reese Brantmeier",
         "age": 22,
         "country": "USA",
         "points": 423
     },
     {
-        "rank": 182,
+        "rank": 185,
         "player": "Akasha Urhobo",
         "age": 19,
         "country": "USA",
         "points": 422
     },
     {
-        "rank": 183,
+        "rank": 186,
         "player": "Darya Astakhova",
         "age": 24,
         "country": "RUS",
         "points": 421
     },
     {
-        "rank": 184,
-        "player": "Sara Sorribes Tormo",
-        "age": 30,
-        "country": "ESP",
-        "points": 420
-    },
-    {
-        "rank": 185,
+        "rank": 187,
         "player": "Elena Pridankina",
         "age": 21,
         "country": "RUS",
         "points": 419
     },
     {
-        "rank": 186,
-        "player": "Greet Minnen",
-        "age": 29,
-        "country": "BEL",
-        "points": 413
-    },
-    {
-        "rank": 187,
+        "rank": 188,
         "player": "Caroline Dolehide",
         "age": 28,
         "country": "USA",
         "points": 413
     },
     {
-        "rank": 188,
+        "rank": 189,
         "player": "Jazmin Ortenzi",
         "age": 25,
         "country": "ARG",
         "points": 412
     },
     {
-        "rank": 189,
+        "rank": 190,
         "player": "Ipek Oz",
         "age": 27,
         "country": "TUR",
         "points": 412
-    },
-    {
-        "rank": 190,
-        "player": "Ekaterine Gorgodze",
-        "age": 35,
-        "country": "GEO",
-        "points": 411
     },
     {
         "rank": 191,
@@ -1359,9 +1359,9 @@
     },
     {
         "rank": 195,
-        "player": "Francesca Curmi",
-        "age": 24,
-        "country": "MLT",
+        "player": "Yuki Naito",
+        "age": 25,
+        "country": "JPN",
         "points": 399
     },
     {
@@ -1387,10 +1387,10 @@
     },
     {
         "rank": 199,
-        "player": "Rositsa Dencheva",
-        "age": 19,
-        "country": "BUL",
-        "points": 387
+        "player": "Francesca Curmi",
+        "age": 24,
+        "country": "MLT",
+        "points": 388
     },
     {
         "rank": 200,
@@ -1415,192 +1415,192 @@
     },
     {
         "rank": 203,
+        "player": "Rositsa Dencheva",
+        "age": 19,
+        "country": "BUL",
+        "points": 380
+    },
+    {
+        "rank": 204,
         "player": "Zhuoxuan Bai",
         "age": 24,
         "country": "CHN",
         "points": 374
     },
     {
-        "rank": 204,
+        "rank": 205,
         "player": "Nao Hibino",
         "age": 32,
         "country": "JPN",
         "points": 374
     },
     {
-        "rank": 205,
+        "rank": 206,
         "player": "Eva Vedder",
         "age": 27,
         "country": "NED",
         "points": 374
     },
     {
-        "rank": 206,
+        "rank": 207,
         "player": "Samira De Stefano",
         "age": 22,
         "country": "ITA",
         "points": 374
     },
     {
-        "rank": 207,
+        "rank": 208,
         "player": "Hayu Kinoshita",
         "age": 20,
         "country": "JPN",
         "points": 372
     },
     {
-        "rank": 208,
+        "rank": 209,
         "player": "Yexin Ma",
         "age": 27,
         "country": "CHN",
         "points": 371
     },
     {
-        "rank": 209,
+        "rank": 210,
         "player": "Fiona Crawley",
         "age": 24,
         "country": "USA",
         "points": 369
     },
     {
-        "rank": 210,
+        "rank": 211,
         "player": "Yeonwoo Ku",
         "age": 23,
         "country": "KOR",
         "points": 368
     },
     {
-        "rank": 211,
+        "rank": 212,
         "player": "Alicia Herrero Linana",
         "age": 27,
         "country": "ESP",
         "points": 364
     },
     {
-        "rank": 212,
+        "rank": 213,
         "player": "Mona Barthel",
         "age": 36,
         "country": "GER",
         "points": 363
     },
     {
-        "rank": 213,
+        "rank": 214,
         "player": "Kyoka Okamura",
         "age": 31,
         "country": "JPN",
         "points": 362
     },
     {
-        "rank": 214,
+        "rank": 215,
         "player": "Hanyu Guo",
         "age": 28,
         "country": "CHN",
         "points": 361
     },
     {
-        "rank": 215,
+        "rank": 216,
         "player": "Harmony Tan",
         "age": 29,
         "country": "FRA",
         "points": 361
     },
     {
-        "rank": 216,
+        "rank": 217,
         "player": "Victoria Jimenez Kasintseva",
         "age": 21,
         "country": "AND",
         "points": 360
     },
     {
-        "rank": 217,
+        "rank": 218,
         "player": "Xiaodi You",
         "age": 30,
         "country": "CHN",
         "points": 360
     },
     {
-        "rank": 218,
+        "rank": 219,
         "player": "Sofya Lansere",
         "age": 26,
         "country": "RUS",
         "points": 360
     },
     {
-        "rank": 219,
+        "rank": 220,
         "player": "Iryna Shymanovich",
         "age": 29,
         "country": "BLR",
         "points": 359
     },
     {
-        "rank": 220,
+        "rank": 221,
         "player": "Martha Matoula",
         "age": 29,
         "country": "GRE",
         "points": 352
     },
     {
-        "rank": 221,
+        "rank": 222,
         "player": "Anastasia Gasanova",
         "age": 27,
         "country": "RUS",
         "points": 347
     },
     {
-        "rank": 222,
+        "rank": 223,
         "player": "Angela Fita Boluda",
         "age": 27,
         "country": "ESP",
         "points": 347
     },
     {
-        "rank": 223,
+        "rank": 224,
         "player": "Kayla Cross",
         "age": 21,
         "country": "CAN",
         "points": 344
     },
     {
-        "rank": 224,
+        "rank": 225,
         "player": "Federica Urgesi",
         "age": 21,
         "country": "ITA",
         "points": 343
     },
     {
-        "rank": 225,
+        "rank": 226,
         "player": "Erika Andreeva",
         "age": 22,
         "country": "RUS",
         "points": 341
     },
     {
-        "rank": 226,
+        "rank": 227,
         "player": "Kajsa Rinaldo Persson",
         "age": 29,
         "country": "SWE",
         "points": 340
     },
     {
-        "rank": 227,
+        "rank": 228,
         "player": "Whitney Osuigwe",
         "age": 24,
         "country": "USA",
         "points": 338
     },
     {
-        "rank": 228,
+        "rank": 229,
         "player": "Varvara Gracheva",
         "age": 26,
         "country": "FRA",
         "points": 337
-    },
-    {
-        "rank": 229,
-        "player": "Justina Mikulskyte",
-        "age": 30,
-        "country": "LTU",
-        "points": 334
     },
     {
         "rank": 230,
@@ -1618,16 +1618,16 @@
     },
     {
         "rank": 232,
-        "player": "Maria Lourdes Carle",
-        "age": 26,
-        "country": "ARG",
-        "points": 328
+        "player": "Justina Mikulskyte",
+        "age": 30,
+        "country": "LTU",
+        "points": 330
     },
     {
         "rank": 233,
-        "player": "Yuki Naito",
-        "age": 25,
-        "country": "JPN",
+        "player": "Maria Lourdes Carle",
+        "age": 26,
+        "country": "ARG",
         "points": 328
     },
     {
@@ -1660,269 +1660,269 @@
     },
     {
         "rank": 238,
+        "player": "Aoi Ito",
+        "age": 22,
+        "country": "JPN",
+        "points": 321
+    },
+    {
+        "rank": 239,
         "player": "Xinxin Yao",
         "age": 23,
         "country": "CHN",
         "points": 320
     },
     {
-        "rank": 239,
+        "rank": 240,
         "player": "Luisina Giovannini",
         "age": 20,
         "country": "ARG",
         "points": 319
     },
     {
-        "rank": 240,
+        "rank": 241,
         "player": "Weronika Falkowska",
         "age": 26,
         "country": "POL",
         "points": 319
     },
     {
-        "rank": 241,
+        "rank": 242,
         "player": "Noemi Basiletti",
         "age": 20,
         "country": "ITA",
         "points": 318
     },
     {
-        "rank": 242,
+        "rank": 243,
         "player": "Malaika Rapolu",
         "age": 23,
         "country": "USA",
         "points": 318
     },
     {
-        "rank": 243,
+        "rank": 244,
         "player": "Valentina Ryser",
         "age": 25,
         "country": "SUI",
         "points": 317
     },
     {
-        "rank": 244,
+        "rank": 245,
         "player": "Varvara Lepchenko",
         "age": 40,
         "country": "USA",
         "points": 316
     },
     {
-        "rank": 245,
+        "rank": 246,
         "player": "Katarina Zavatska",
         "age": 26,
         "country": "UKR",
         "points": 316
     },
     {
-        "rank": 246,
+        "rank": 247,
         "player": "Alisa Oktiabreva",
         "age": 18,
         "country": "CZE",
         "points": 315
     },
     {
-        "rank": 247,
+        "rank": 248,
         "player": "Katherine Sebov",
         "age": 27,
         "country": "CAN",
         "points": 314
     },
     {
-        "rank": 248,
+        "rank": 249,
         "player": "Matilde Jorge",
         "age": 22,
         "country": "POR",
         "points": 314
     },
     {
-        "rank": 249,
+        "rank": 250,
         "player": "Yasmine Kabbaj",
         "age": 22,
         "country": "MAR",
         "points": 313
     },
     {
-        "rank": 250,
+        "rank": 251,
         "player": "Lucie Havlickova",
         "age": 21,
         "country": "CZE",
         "points": 310
     },
     {
-        "rank": 251,
+        "rank": 252,
         "player": "Polona Hercog",
         "age": 35,
         "country": "SLO",
         "points": 308
     },
     {
-        "rank": 252,
+        "rank": 253,
+        "player": "Arantxa Rus",
+        "age": 36,
+        "country": "NED",
+        "points": 307
+    },
+    {
+        "rank": 254,
         "player": "Francisca Jorge",
         "age": 26,
         "country": "POR",
         "points": 305
     },
     {
-        "rank": 253,
+        "rank": 255,
         "player": "Xinyu Gao",
         "age": 29,
         "country": "CHN",
         "points": 303
     },
     {
-        "rank": 254,
-        "player": "Arantxa Rus",
-        "age": 36,
-        "country": "NED",
-        "points": 303
-    },
-    {
-        "rank": 255,
+        "rank": 256,
         "player": "Anouk Koevermans",
         "age": 22,
         "country": "NED",
         "points": 299
     },
     {
-        "rank": 256,
+        "rank": 257,
         "player": "Oceane Dodin",
         "age": 30,
         "country": "FRA",
         "points": 297
     },
     {
-        "rank": 257,
+        "rank": 258,
+        "player": "Jessika Ponchet",
+        "age": 30,
+        "country": "FRA",
+        "points": 296
+    },
+    {
+        "rank": 259,
         "player": "Sara Saito",
         "age": 20,
         "country": "JPN",
         "points": 296
     },
     {
-        "rank": 258,
+        "rank": 260,
         "player": "Jennifer Ruggeri",
         "age": 23,
         "country": "ITA",
         "points": 295
     },
     {
-        "rank": 259,
+        "rank": 261,
         "player": "Hiromi Abe",
         "age": 26,
         "country": "JPN",
         "points": 291
     },
     {
-        "rank": 260,
+        "rank": 262,
+        "player": "Daria Egorova",
+        "age": 19,
+        "country": "RUS",
+        "points": 287
+    },
+    {
+        "rank": 263,
         "player": "Lois Boisson",
         "age": 23,
         "country": "FRA",
         "points": 286
     },
     {
-        "rank": 261,
+        "rank": 264,
+        "player": "Aurora Zantedeschi",
+        "age": 26,
+        "country": "ITA",
+        "points": 286
+    },
+    {
+        "rank": 265,
         "player": "Joelle Steur",
         "age": 22,
         "country": "GER",
         "points": 285
     },
     {
-        "rank": 262,
+        "rank": 266,
         "player": "Vivian Wolff",
         "age": 28,
         "country": "USA",
         "points": 284
     },
     {
-        "rank": 263,
+        "rank": 267,
         "player": "Lin Zhu",
         "age": 32,
         "country": "CHN",
         "points": 283
     },
     {
-        "rank": 264,
+        "rank": 268,
         "player": "Giorgia Pedone",
         "age": 22,
         "country": "ITA",
         "points": 283
     },
     {
-        "rank": 265,
-        "player": "Aurora Zantedeschi",
-        "age": 26,
-        "country": "ITA",
-        "points": 283
-    },
-    {
-        "rank": 266,
+        "rank": 269,
         "player": "Despina Papamichail",
         "age": 33,
         "country": "GRE",
         "points": 282
     },
     {
-        "rank": 267,
+        "rank": 270,
         "player": "Nastasja Schunk",
         "age": 23,
         "country": "GER",
         "points": 282
     },
     {
-        "rank": 268,
+        "rank": 271,
         "player": "Ayana Akli",
         "age": 25,
         "country": "USA",
         "points": 279
     },
     {
-        "rank": 269,
+        "rank": 272,
         "player": "Caijsa Hennemann",
         "age": 25,
         "country": "SWE",
         "points": 276
     },
     {
-        "rank": 270,
+        "rank": 273,
         "player": "Ariana Geerlings",
         "age": 21,
         "country": "ESP",
         "points": 273
     },
     {
-        "rank": 271,
+        "rank": 274,
         "player": "Lola Radivojevic",
         "age": 21,
         "country": "SRB",
         "points": 271
     },
     {
-        "rank": 272,
-        "player": "Jessika Ponchet",
-        "age": 30,
-        "country": "FRA",
-        "points": 270
-    },
-    {
-        "rank": 273,
-        "player": "Daria Egorova",
-        "age": 19,
-        "country": "RUS",
-        "points": 268
-    },
-    {
-        "rank": 274,
+        "rank": 275,
         "player": "Hanna Chang",
         "age": 28,
         "country": "USA",
         "points": 264
-    },
-    {
-        "rank": 275,
-        "player": "Aoi Ito",
-        "age": 22,
-        "country": "JPN",
-        "points": 262
     },
     {
         "rank": 276,
@@ -1933,492 +1933,492 @@
     },
     {
         "rank": 277,
+        "player": "Katarina Kuzmova",
+        "age": 25,
+        "country": "SVK",
+        "points": 261
+    },
+    {
+        "rank": 278,
         "player": "Carolina Alves",
         "age": 30,
         "country": "BRA",
         "points": 258
     },
     {
-        "rank": 278,
+        "rank": 279,
         "player": "Valeriya Strakhova",
         "age": 31,
         "country": "UKR",
         "points": 257
     },
     {
-        "rank": 279,
+        "rank": 280,
         "player": "Lisa Zaar",
         "age": 26,
         "country": "SWE",
         "points": 254
     },
     {
-        "rank": 280,
+        "rank": 281,
         "player": "Dayeon Back",
         "age": 24,
         "country": "KOR",
         "points": 253
     },
     {
-        "rank": 281,
+        "rank": 282,
         "player": "Mina Hodzic",
         "age": 24,
         "country": "GER",
         "points": 252
     },
     {
-        "rank": 282,
+        "rank": 283,
         "player": "Martina Trevisan",
         "age": 33,
         "country": "ITA",
         "points": 251
     },
     {
-        "rank": 283,
+        "rank": 284,
         "player": "Gina Feistel",
         "age": 23,
         "country": "POL",
         "points": 250
     },
     {
-        "rank": 284,
+        "rank": 285,
         "player": "Cadence Brace",
         "age": 21,
         "country": "CAN",
         "points": 247
     },
     {
-        "rank": 285,
+        "rank": 286,
         "player": "Yufei Ren",
         "age": 20,
         "country": "CHN",
         "points": 247
     },
     {
-        "rank": 286,
+        "rank": 287,
         "player": "Alena Kovackova",
         "age": 18,
         "country": "CZE",
         "points": 246
     },
     {
-        "rank": 287,
+        "rank": 288,
         "player": "Lea Ma",
         "age": 25,
         "country": "USA",
         "points": 245
     },
     {
-        "rank": 288,
+        "rank": 289,
         "player": "Ena Koike",
         "age": 20,
         "country": "JPN",
         "points": 245
     },
     {
-        "rank": 289,
+        "rank": 290,
         "player": "Anastasia Zolotareva",
         "age": 24,
         "country": "RUS",
         "points": 243
     },
     {
-        "rank": 290,
+        "rank": 291,
         "player": "Tessa Johanna Brockmann",
         "age": 21,
         "country": "GER",
         "points": 242
     },
     {
-        "rank": 291,
+        "rank": 292,
+        "player": "Sofia Johnson",
+        "age": 22,
+        "country": "GBR",
+        "points": 241
+    },
+    {
+        "rank": 293,
         "player": "Savannah Broadus",
         "age": 24,
         "country": "USA",
         "points": 240
     },
     {
-        "rank": 292,
+        "rank": 294,
         "player": "Haruka Kaji",
         "age": 32,
         "country": "JPN",
         "points": 240
     },
     {
-        "rank": 293,
+        "rank": 295,
         "player": "Mariam Bolkvadze",
         "age": 28,
         "country": "GEO",
-        "points": 238
+        "points": 239
     },
     {
-        "rank": 294,
+        "rank": 296,
         "player": "Priscilla Hon",
         "age": 28,
         "country": "AUS",
         "points": 238
     },
     {
-        "rank": 295,
-        "player": "Lucciana Perez Alarcon",
-        "age": 21,
-        "country": "PER",
-        "points": 238
-    },
-    {
-        "rank": 296,
+        "rank": 297,
         "player": "Anastasia Kulikova",
         "age": 26,
         "country": "FIN",
         "points": 236
     },
     {
-        "rank": 297,
-        "player": "Caroline Werner",
-        "age": 30,
+        "rank": 298,
+        "player": "Anna-Lena Friedsam",
+        "age": 32,
         "country": "GER",
+        "points": 235
+    },
+    {
+        "rank": 299,
+        "player": "Jenny Lim",
+        "age": 21,
+        "country": "FRA",
         "points": 234
     },
     {
-        "rank": 298,
+        "rank": 300,
         "player": "Lizette Cabrera",
-        "age": 28,
+        "age": 29,
         "country": "AUS",
         "points": 232
     },
     {
-        "rank": 299,
+        "rank": 301,
         "player": "Lea Boskovic",
         "age": 27,
         "country": "CRO",
         "points": 232
     },
     {
-        "rank": 300,
-        "player": "Katarina Kuzmova",
-        "age": 25,
-        "country": "SVK",
-        "points": 232
-    },
-    {
-        "rank": 301,
+        "rank": 302,
         "player": "Elena Malygina",
         "age": 26,
         "country": "EST",
         "points": 231
     },
     {
-        "rank": 302,
+        "rank": 303,
         "player": "Britt Du Pree",
         "age": 19,
         "country": "NED",
         "points": 231
     },
     {
-        "rank": 303,
+        "rank": 304,
+        "player": "Caroline Werner",
+        "age": 30,
+        "country": "GER",
+        "points": 227
+    },
+    {
+        "rank": 305,
         "player": "Zongyu Li",
         "age": 23,
         "country": "CHN",
         "points": 226
     },
     {
-        "rank": 304,
+        "rank": 306,
         "player": "Elena Micic",
         "age": 22,
         "country": "AUS",
         "points": 225
     },
     {
-        "rank": 305,
-        "player": "Darya Khamutsianskaya",
-        "age": 22,
-        "country": "BLR",
-        "points": 225
-    },
-    {
-        "rank": 306,
+        "rank": 307,
         "player": "Vaishnavi Adkar",
         "age": 22,
         "country": "IND",
         "points": 225
     },
     {
-        "rank": 307,
+        "rank": 308,
         "player": "Mei Yamaguchi",
         "age": 27,
         "country": "JPN",
         "points": 223
     },
     {
-        "rank": 308,
+        "rank": 309,
+        "player": "Lucciana Perez Alarcon",
+        "age": 21,
+        "country": "PER",
+        "points": 223
+    },
+    {
+        "rank": 310,
         "player": "Fangran Tian",
         "age": 23,
         "country": "CHN",
         "points": 222
     },
     {
-        "rank": 309,
-        "player": "Anna-Lena Friedsam",
-        "age": 32,
-        "country": "GER",
-        "points": 221
-    },
-    {
-        "rank": 310,
+        "rank": 311,
         "player": "Julie Struplova",
         "age": 22,
         "country": "CZE",
         "points": 221
     },
     {
-        "rank": 311,
+        "rank": 312,
+        "player": "Rada Zolotareva",
+        "age": 18,
+        "country": "RUS",
+        "points": 221
+    },
+    {
+        "rank": 313,
         "player": "Lidia Encheva",
         "age": 20,
         "country": "BUL",
         "points": 221
     },
     {
-        "rank": 312,
+        "rank": 314,
         "player": "Kylie Collins",
         "age": 24,
         "country": "USA",
         "points": 219
     },
     {
-        "rank": 313,
+        "rank": 315,
         "player": "Sakura Hosogi",
         "age": 26,
         "country": "JPN",
         "points": 219
     },
     {
-        "rank": 314,
+        "rank": 316,
         "player": "Madison Sieg",
         "age": 23,
         "country": "USA",
         "points": 217
     },
     {
-        "rank": 315,
+        "rank": 317,
         "player": "Martina Capurro Taborda",
         "age": 29,
         "country": "ARG",
         "points": 217
     },
     {
-        "rank": 316,
+        "rank": 318,
         "player": "Elena Ruxandra Bertea",
         "age": 20,
         "country": "ROU",
         "points": 216
     },
     {
-        "rank": 317,
+        "rank": 319,
         "player": "Ana Sofia S\u00e1nchez",
         "age": 32,
         "country": "MEX",
         "points": 215
     },
     {
-        "rank": 318,
+        "rank": 320,
         "player": "Ella Mcdonald",
         "age": 21,
         "country": "GBR",
         "points": 215
     },
     {
-        "rank": 319,
+        "rank": 321,
+        "player": "Darya Khamutsianskaya",
+        "age": 22,
+        "country": "BLR",
+        "points": 215
+    },
+    {
+        "rank": 322,
         "player": "Carolyn Ansari",
         "age": 25,
         "country": "USA",
         "points": 215
     },
     {
-        "rank": 320,
+        "rank": 323,
         "player": "Xinran Sun",
         "age": 16,
         "country": "CHN",
         "points": 213
     },
     {
-        "rank": 321,
+        "rank": 324,
         "player": "Raluka Serban",
         "age": 29,
         "country": "CYP",
         "points": 212
     },
     {
-        "rank": 322,
+        "rank": 325,
         "player": "Heather Watson",
         "age": 34,
         "country": "GBR",
         "points": 211
     },
     {
-        "rank": 323,
-        "player": "Jenny Lim",
-        "age": 21,
-        "country": "FRA",
-        "points": 208
-    },
-    {
-        "rank": 324,
+        "rank": 326,
         "player": "Mika Stojsavljevic",
         "age": 18,
         "country": "GBR",
         "points": 207
     },
     {
-        "rank": 325,
-        "player": "Rada Zolotareva",
-        "age": 18,
-        "country": "RUS",
-        "points": 207
+        "rank": 327,
+        "player": "Weronika Ewald",
+        "age": 20,
+        "country": "POL",
+        "points": 206
     },
     {
-        "rank": 326,
+        "rank": 328,
         "player": "Elena Milovanovic",
         "age": 25,
         "country": "SRB",
         "points": 206
     },
     {
-        "rank": 327,
+        "rank": 329,
+        "player": "Jia-Jing Lu",
+        "age": 37,
+        "country": "CHN",
+        "points": 205
+    },
+    {
+        "rank": 330,
         "player": "Zuzanna Pawlikowska",
         "age": 21,
         "country": "POL",
         "points": 205
     },
     {
-        "rank": 328,
+        "rank": 331,
+        "player": "Aneta Laboutkova",
+        "age": 26,
+        "country": "CZE",
+        "points": 204
+    },
+    {
+        "rank": 332,
         "player": "Sohyun Park",
         "age": 24,
         "country": "KOR",
         "points": 203
     },
     {
-        "rank": 329,
-        "player": "Weronika Ewald",
-        "age": 20,
-        "country": "POL",
-        "points": 203
-    },
-    {
-        "rank": 330,
+        "rank": 333,
         "player": "Diletta Cherubini",
         "age": 24,
         "country": "ITA",
         "points": 202
     },
     {
-        "rank": 331,
+        "rank": 334,
+        "player": "Margaux Rouvroy",
+        "age": 25,
+        "country": "FRA",
+        "points": 201
+    },
+    {
+        "rank": 335,
         "player": "Tereza Martincova",
         "age": 32,
         "country": "CZE",
         "points": 201
     },
     {
-        "rank": 332,
+        "rank": 336,
         "player": "Victoria Bosio",
         "age": 32,
         "country": "ARG",
         "points": 201
     },
     {
-        "rank": 333,
+        "rank": 337,
         "player": "Carlota Martinez Cirez",
         "age": 25,
         "country": "ESP",
         "points": 199
     },
     {
-        "rank": 334,
+        "rank": 338,
         "player": "Anastasia Tikhonova",
         "age": 25,
         "country": "RUS",
         "points": 199
     },
     {
-        "rank": 335,
-        "player": "Aneta Laboutkova",
-        "age": 26,
-        "country": "CZE",
-        "points": 199
-    },
-    {
-        "rank": 336,
+        "rank": 339,
         "player": "Angelina Voloshchuk",
         "age": 19,
         "country": "POR",
         "points": 198
     },
     {
-        "rank": 337,
+        "rank": 340,
         "player": "Gabriela Ce",
         "age": 33,
         "country": "BRA",
         "points": 198
     },
     {
-        "rank": 338,
+        "rank": 341,
         "player": "Rina Saigo",
         "age": 26,
         "country": "JPN",
         "points": 197
     },
     {
-        "rank": 339,
-        "player": "Alessandra Mazzola",
-        "age": 27,
-        "country": "ITA",
-        "points": 197
-    },
-    {
-        "rank": 340,
-        "player": "Margaux Rouvroy",
-        "age": 25,
-        "country": "FRA",
-        "points": 196
-    },
-    {
-        "rank": 341,
+        "rank": 342,
         "player": "Ariana Arseneault",
         "age": 24,
         "country": "CAN",
         "points": 195
     },
     {
-        "rank": 342,
-        "player": "Varvara Panshina",
-        "age": 20,
-        "country": "RUS",
-        "points": 194
-    },
-    {
         "rank": 343,
-        "player": "Sofia Johnson",
-        "age": 22,
-        "country": "GBR",
-        "points": 194
-    },
-    {
-        "rank": 344,
         "player": "Julia Stusek",
         "age": 18,
         "country": "GER",
         "points": 194
     },
     {
-        "rank": 345,
+        "rank": 344,
         "player": "Ksenia Zaytseva",
         "age": 22,
         "country": "RUS",
         "points": 193
     },
     {
-        "rank": 346,
+        "rank": 345,
         "player": "En-Shuo Liang",
         "age": 26,
         "country": "TPE",
+        "points": 193
+    },
+    {
+        "rank": 346,
+        "player": "Miriana Tona",
+        "age": 31,
+        "country": "ITA",
         "points": 193
     },
     {
@@ -2426,49 +2426,49 @@
         "player": "Viktoria Morvayova",
         "age": 25,
         "country": "SVK",
-        "points": 192
+        "points": 191
     },
     {
         "rank": 348,
+        "player": "Varvara Panshina",
+        "age": 20,
+        "country": "RUS",
+        "points": 191
+    },
+    {
+        "rank": 349,
         "player": "Yujia Huang",
         "age": 24,
         "country": "CHN",
         "points": 191
     },
     {
-        "rank": 349,
+        "rank": 350,
         "player": "Chloe Paquet",
         "age": 32,
         "country": "FRA",
         "points": 190
     },
     {
-        "rank": 350,
+        "rank": 351,
         "player": "Ruth Roura Llaverias",
         "age": 20,
         "country": "ESP",
         "points": 189
     },
     {
-        "rank": 351,
+        "rank": 352,
+        "player": "Alessandra Mazzola",
+        "age": 27,
+        "country": "ITA",
+        "points": 189
+    },
+    {
+        "rank": 353,
         "player": "Selena Janicijevic",
         "age": 24,
         "country": "FRA",
         "points": 187
-    },
-    {
-        "rank": 352,
-        "player": "Aran Teixido Garcia",
-        "age": 25,
-        "country": "ESP",
-        "points": 186
-    },
-    {
-        "rank": 353,
-        "player": "Miriana Tona",
-        "age": 31,
-        "country": "ITA",
-        "points": 186
     },
     {
         "rank": 354,
@@ -2493,72 +2493,72 @@
     },
     {
         "rank": 357,
+        "player": "Aran Teixido Garcia",
+        "age": 25,
+        "country": "ESP",
+        "points": 185
+    },
+    {
+        "rank": 358,
         "player": "Mariia Golovina",
         "age": 19,
         "country": "RUS",
         "points": 185
     },
     {
-        "rank": 358,
+        "rank": 359,
         "player": "Naiktha Bains",
-        "age": 28,
+        "age": 29,
         "country": "GBR",
         "points": 184
     },
     {
-        "rank": 359,
+        "rank": 360,
         "player": "Olivia Gadecki",
         "age": 24,
         "country": "AUS",
         "points": 183
     },
     {
-        "rank": 360,
+        "rank": 361,
         "player": "Zhibek Kulambayeva",
         "age": 26,
         "country": "KAZ",
         "points": 183
     },
     {
-        "rank": 361,
+        "rank": 362,
         "player": "Vera Zvonareva",
         "age": 42,
         "country": "RUS",
         "points": 182
     },
     {
-        "rank": 362,
+        "rank": 363,
         "player": "Kathinka Von Deichmann",
         "age": 32,
         "country": "LIE",
         "points": 180
     },
     {
-        "rank": 363,
+        "rank": 364,
         "player": "Loes Ebeling Koning",
         "age": 20,
         "country": "NED",
         "points": 180
     },
     {
-        "rank": 364,
+        "rank": 365,
         "player": "Jessica Pieri",
         "age": 29,
         "country": "ITA",
         "points": 179
     },
     {
-        "rank": 365,
+        "rank": 366,
         "player": "Lucie Nguyen Tan",
         "age": 23,
         "country": "FRA",
-        "points": 179
-    },
-    {
-        "rank": 366,
-        "player": "Jia-Jing Lu",
-        "age": 37,
-        "country": "CHN",
         "points": 179
     },
     {
@@ -2577,79 +2577,79 @@
     },
     {
         "rank": 369,
+        "player": "Chengyiyi Yuan",
+        "age": 26,
+        "country": "CHN",
+        "points": 175
+    },
+    {
+        "rank": 370,
         "player": "Lucia Cortez Llorca",
         "age": 26,
         "country": "ESP",
         "points": 175
     },
     {
-        "rank": 370,
+        "rank": 371,
         "player": "Sada Nahimana",
         "age": 25,
         "country": "BDI",
         "points": 174
     },
     {
-        "rank": 371,
+        "rank": 372,
         "player": "Priska Nugroho",
         "age": 23,
         "country": "INA",
         "points": 174
     },
     {
-        "rank": 372,
+        "rank": 373,
         "player": "Valentina  Steiner",
         "age": 20,
         "country": "GER",
         "points": 173
     },
     {
-        "rank": 373,
+        "rank": 374,
         "player": "Deborah Chiesa",
         "age": 30,
         "country": "ITA",
         "points": 172
     },
     {
-        "rank": 374,
+        "rank": 375,
         "player": "Ekaterina Perelygina",
         "age": 20,
         "country": "AUT",
         "points": 172
     },
     {
-        "rank": 375,
+        "rank": 376,
+        "player": "Valentina Ivanov",
+        "age": 25,
+        "country": "NZL",
+        "points": 172
+    },
+    {
+        "rank": 377,
         "player": "Lina Gjorcheska",
         "age": 32,
         "country": "MKD",
         "points": 171
     },
     {
-        "rank": 376,
+        "rank": 378,
         "player": "Katrina Scott",
         "age": 22,
         "country": "USA",
         "points": 171
     },
     {
-        "rank": 377,
-        "player": "Chengyiyi Yuan",
-        "age": 26,
-        "country": "CHN",
-        "points": 170
-    },
-    {
-        "rank": 378,
+        "rank": 379,
         "player": "Dalila Spiteri",
         "age": 29,
         "country": "ITA",
-        "points": 169
-    },
-    {
-        "rank": 379,
-        "player": "Kristiana Sidorova",
-        "age": 20,
-        "country": "RUS",
         "points": 169
     },
     {
@@ -2675,17 +2675,17 @@
     },
     {
         "rank": 383,
-        "player": "Marie Vogt",
-        "age": 21,
-        "country": "GER",
-        "points": 167
-    },
-    {
-        "rank": 384,
         "player": "Iva Primorac Pavicic",
         "age": 30,
         "country": "CRO",
         "points": 167
+    },
+    {
+        "rank": 384,
+        "player": "Kristiana Sidorova",
+        "age": 20,
+        "country": "RUS",
+        "points": 166
     },
     {
         "rank": 385,
@@ -2710,178 +2710,178 @@
     },
     {
         "rank": 388,
+        "player": "Marie Vogt",
+        "age": 21,
+        "country": "GER",
+        "points": 163
+    },
+    {
+        "rank": 389,
         "player": "Alina Granwehr",
         "age": 23,
         "country": "SUI",
         "points": 163
     },
     {
-        "rank": 389,
+        "rank": 390,
         "player": "Amelia Rajecki",
         "age": 24,
         "country": "GBR",
         "points": 162
     },
     {
-        "rank": 390,
+        "rank": 391,
         "player": "Lea Nilsson",
         "age": 18,
         "country": "SWE",
         "points": 161
     },
     {
-        "rank": 391,
+        "rank": 392,
         "player": "Lulu Sun",
         "age": 25,
         "country": "NZL",
         "points": 160
     },
     {
-        "rank": 392,
+        "rank": 393,
         "player": "Viktoria Tomova-Traycheva",
         "age": 31,
         "country": "BUL",
         "points": 160
     },
     {
-        "rank": 393,
+        "rank": 394,
         "player": "Maria Garcia Cid",
         "age": 21,
         "country": "ESP",
         "points": 160
     },
     {
-        "rank": 394,
+        "rank": 395,
         "player": "Yidi Yang",
-        "age": 26,
+        "age": 27,
         "country": "CHN",
         "points": 160
-    },
-    {
-        "rank": 395,
-        "player": "Vaidehee Chaudhari",
-        "age": 26,
-        "country": "IND",
-        "points": 159
     },
     {
         "rank": 396,
         "player": "Lan Mi",
         "age": 22,
         "country": "CHN",
-        "points": 159
+        "points": 160
     },
     {
         "rank": 397,
+        "player": "Vaidehee Chaudhari",
+        "age": 26,
+        "country": "IND",
+        "points": 159
+    },
+    {
+        "rank": 398,
+        "player": "Naho Sato",
+        "age": 25,
+        "country": "JPN",
+        "points": 159
+    },
+    {
+        "rank": 399,
         "player": "Hina Inoue",
         "age": 23,
         "country": "USA",
         "points": 158
     },
     {
-        "rank": 398,
+        "rank": 400,
         "player": "Diana Martynov",
         "age": 25,
         "country": "FRA",
         "points": 157
     },
     {
-        "rank": 399,
+        "rank": 401,
         "player": "Alina Shcherbinina",
         "age": 23,
         "country": "RUS",
         "points": 157
     },
     {
-        "rank": 400,
-        "player": "Hibah Shaikh",
-        "age": 24,
-        "country": "USA",
-        "points": 157
-    },
-    {
-        "rank": 401,
+        "rank": 402,
         "player": "Dalila Jakupovic",
         "age": 35,
         "country": "SLO",
         "points": 155
     },
     {
-        "rank": 402,
+        "rank": 403,
         "player": "Radka Zelnickova",
         "age": 23,
         "country": "SVK",
         "points": 155
     },
     {
-        "rank": 403,
+        "rank": 404,
         "player": "Olga Danilovic",
         "age": 25,
         "country": "SRB",
         "points": 154
     },
     {
-        "rank": 404,
-        "player": "Martina Colmegna",
-        "age": 30,
-        "country": "ITA",
+        "rank": 405,
+        "player": "Emma Lene",
+        "age": 27,
+        "country": "FRA",
         "points": 154
     },
     {
-        "rank": 405,
+        "rank": 406,
+        "player": "Mio Mushika",
+        "age": 21,
+        "country": "JPN",
+        "points": 154
+    },
+    {
+        "rank": 407,
         "player": "Valentini Grammatikopoulou",
         "age": 29,
         "country": "GRE",
         "points": 153
     },
     {
-        "rank": 406,
-        "player": "Emma Lene",
-        "age": 27,
-        "country": "FRA",
-        "points": 153
-    },
-    {
-        "rank": 407,
-        "player": "Naho Sato",
-        "age": 25,
-        "country": "JPN",
-        "points": 153
-    },
-    {
         "rank": 408,
-        "player": "Valentina Ivanov",
-        "age": 25,
-        "country": "NZL",
-        "points": 153
-    },
-    {
-        "rank": 409,
         "player": "Beatrise Zeltina",
         "age": 19,
         "country": "LAT",
         "points": 153
     },
     {
-        "rank": 410,
+        "rank": 409,
         "player": "Sijia Wei",
         "age": 23,
         "country": "CHN",
         "points": 152
     },
     {
-        "rank": 411,
+        "rank": 410,
         "player": "Eva Bennemann",
         "age": 19,
         "country": "GER",
         "points": 152
     },
     {
-        "rank": 412,
+        "rank": 411,
         "player": "Kira Pavlova",
         "age": 22,
         "country": "RUS",
         "points": 152
+    },
+    {
+        "rank": 412,
+        "player": "Lamis Alhussein Abdel Aziz",
+        "age": 28,
+        "country": "EGY",
+        "points": 150
     },
     {
         "rank": 413,
@@ -2892,359 +2892,359 @@
     },
     {
         "rank": 414,
-        "player": "Mio Mushika",
-        "age": 21,
-        "country": "JPN",
-        "points": 150
+        "player": "Martina Colmegna",
+        "age": 30,
+        "country": "ITA",
+        "points": 149
     },
     {
         "rank": 415,
+        "player": "Jule Niemeier",
+        "age": 27,
+        "country": "GER",
+        "points": 149
+    },
+    {
+        "rank": 416,
         "player": "Miho Kuramochi",
         "age": 28,
         "country": "JPN",
         "points": 147
     },
     {
-        "rank": 416,
+        "rank": 417,
         "player": "Isabella Shinikova",
         "age": 35,
         "country": "BUL",
         "points": 147
     },
     {
-        "rank": 417,
+        "rank": 418,
         "player": "Stephanie Visscher",
         "age": 26,
         "country": "NED",
         "points": 147
     },
     {
-        "rank": 418,
+        "rank": 419,
         "player": "Jiayi Wang",
         "age": 19,
         "country": "CHN",
         "points": 145
     },
     {
-        "rank": 419,
+        "rank": 420,
         "player": "Nina Vargova",
         "age": 21,
         "country": "SVK",
         "points": 145
     },
     {
-        "rank": 420,
-        "player": "Jule Niemeier",
-        "age": 27,
-        "country": "GER",
+        "rank": 421,
+        "player": "Victoria Milovanova",
+        "age": 19,
+        "country": "RUS",
+        "points": 145
+    },
+    {
+        "rank": 422,
+        "player": "Marie Mettraux",
+        "age": 26,
+        "country": "SUI",
         "points": 144
     },
     {
-        "rank": 421,
+        "rank": 423,
         "player": "Lucija Ciric Bagaric",
         "age": 22,
         "country": "CRO",
         "points": 142
     },
     {
-        "rank": 422,
+        "rank": 424,
         "player": "Katerina Tsygourova",
         "age": 26,
         "country": "SUI",
         "points": 142
     },
     {
-        "rank": 423,
+        "rank": 425,
         "player": "Sahaja  Yamalapalli",
         "age": 26,
         "country": "IND",
         "points": 142
     },
     {
-        "rank": 424,
+        "rank": 426,
         "player": "Anna Kubareva",
         "age": 25,
         "country": "BLR",
         "points": 142
     },
     {
-        "rank": 425,
+        "rank": 427,
         "player": "Wushuang Zheng",
         "age": 28,
         "country": "CHN",
         "points": 141
     },
     {
-        "rank": 426,
+        "rank": 428,
         "player": "Amandine Hesse",
         "age": 33,
         "country": "FRA",
         "points": 141
     },
     {
-        "rank": 427,
+        "rank": 429,
         "player": "Beatriz Haddad Maia",
         "age": 30,
         "country": "BRA",
         "points": 140
     },
     {
-        "rank": 428,
+        "rank": 430,
         "player": "Jana Kovackova",
         "age": 16,
         "country": "CZE",
         "points": 140
     },
     {
-        "rank": 429,
-        "player": "Lamis Alhussein Abdel Aziz",
-        "age": 28,
-        "country": "EGY",
-        "points": 140
+        "rank": 431,
+        "player": "Astra Sharma",
+        "age": 31,
+        "country": "AUS",
+        "points": 139
     },
     {
-        "rank": 430,
+        "rank": 432,
         "player": "Tiphanie Lemaitre",
         "age": 26,
         "country": "FRA",
         "points": 139
     },
     {
-        "rank": 431,
+        "rank": 433,
         "player": "Elina Nepliy",
         "age": 29,
         "country": "RUS",
         "points": 139
     },
     {
-        "rank": 432,
+        "rank": 434,
+        "player": "Maria Sara Popa",
+        "age": 21,
+        "country": "ROU",
+        "points": 138
+    },
+    {
+        "rank": 435,
         "player": "Dana Guzman",
         "age": 23,
         "country": "PER",
         "points": 138
     },
     {
-        "rank": 433,
+        "rank": 436,
         "player": "Laura Mair",
         "age": 23,
         "country": "ITA",
         "points": 137
     },
     {
-        "rank": 434,
+        "rank": 437,
         "player": "Carson Tanguilig",
         "age": 23,
         "country": "USA",
         "points": 137
     },
     {
-        "rank": 435,
+        "rank": 438,
         "player": "Alice Rame",
         "age": 29,
         "country": "FRA",
         "points": 136
     },
     {
-        "rank": 436,
+        "rank": 439,
+        "player": "Tahlia Kokkinis",
+        "age": 18,
+        "country": "AUS",
+        "points": 136
+    },
+    {
+        "rank": 440,
         "player": "Lia Karatancheva",
         "age": 23,
         "country": "BUL",
         "points": 136
     },
     {
-        "rank": 437,
-        "player": "Fernanda Labrana",
-        "age": 27,
-        "country": "CHI",
-        "points": 136
-    },
-    {
-        "rank": 438,
-        "player": "Marie Mettraux",
-        "age": 26,
-        "country": "SUI",
-        "points": 134
-    },
-    {
-        "rank": 439,
+        "rank": 441,
         "player": "Marina Stakusic",
         "age": 22,
         "country": "CAN",
         "points": 133
     },
     {
-        "rank": 440,
+        "rank": 442,
         "player": "Carmen Gallardo Guevara",
         "age": 23,
         "country": "ESP",
         "points": 133
     },
     {
-        "rank": 441,
+        "rank": 443,
+        "player": "Kayo Nishimura",
+        "age": 20,
+        "country": "JPN",
+        "points": 133
+    },
+    {
+        "rank": 444,
         "player": "Anja Stankovic",
         "age": 21,
         "country": "SRB",
         "points": 133
     },
     {
-        "rank": 442,
+        "rank": 445,
+        "player": "Daria Yesypchuk",
+        "age": 21,
+        "country": "UKR",
+        "points": 132
+    },
+    {
+        "rank": 446,
+        "player": "Sandra Samir",
+        "age": 29,
+        "country": "EGY",
+        "points": 132
+    },
+    {
+        "rank": 447,
+        "player": "Fernanda Labrana",
+        "age": 27,
+        "country": "CHI",
+        "points": 131
+    },
+    {
+        "rank": 448,
         "player": "Tena Lukas",
         "age": 31,
         "country": "CRO",
         "points": 131
     },
     {
-        "rank": 443,
-        "player": "Victoria Milovanova",
-        "age": 19,
-        "country": "RUS",
+        "rank": 449,
+        "player": "Connie Ma",
+        "age": 23,
+        "country": "USA",
         "points": 131
     },
     {
-        "rank": 444,
+        "rank": 450,
         "player": "Kanon Sawashiro",
         "age": 18,
         "country": "JPN",
         "points": 130
     },
     {
-        "rank": 445,
+        "rank": 451,
         "player": "Angella Okutoyi",
         "age": 22,
         "country": "KEN",
         "points": 130
     },
     {
-        "rank": 446,
+        "rank": 452,
         "player": "Jodie Burrage",
         "age": 27,
         "country": "GBR",
         "points": 129
     },
     {
-        "rank": 447,
+        "rank": 453,
         "player": "Esther Adeshina",
         "age": 25,
         "country": "GBR",
         "points": 128
     },
     {
-        "rank": 448,
-        "player": "Astra Sharma",
-        "age": 31,
-        "country": "AUS",
-        "points": 128
-    },
-    {
-        "rank": 449,
+        "rank": 454,
         "player": "Jiaqi Wang",
         "age": 24,
         "country": "CHN",
         "points": 128
     },
     {
-        "rank": 450,
+        "rank": 455,
         "player": "Irina-Camelia Begu-Crivoi",
         "age": 36,
         "country": "ROU",
         "points": 127
     },
     {
-        "rank": 451,
-        "player": "Kayo Nishimura",
-        "age": 20,
-        "country": "JPN",
+        "rank": 456,
+        "player": "Camilla Zanolini",
+        "age": 23,
+        "country": "ITA",
         "points": 127
     },
     {
-        "rank": 452,
+        "rank": 457,
         "player": "Momoko Kobori",
         "age": 28,
         "country": "JPN",
         "points": 126
     },
     {
-        "rank": 453,
-        "player": "Tahlia Kokkinis",
-        "age": 18,
-        "country": "AUS",
-        "points": 125
-    },
-    {
-        "rank": 454,
+        "rank": 458,
         "player": "Rinko Matsuda",
         "age": 21,
         "country": "JPN",
         "points": 125
     },
     {
-        "rank": 455,
+        "rank": 459,
         "player": "Sapfo Sakellaridi",
         "age": 23,
         "country": "GRE",
         "points": 125
     },
     {
-        "rank": 456,
+        "rank": 460,
         "player": "Justina Gonzalez Daniele",
         "age": 21,
         "country": "ARG",
         "points": 125
     },
     {
-        "rank": 457,
-        "player": "Sandra Samir",
-        "age": 29,
-        "country": "EGY",
-        "points": 125
-    },
-    {
-        "rank": 458,
+        "rank": 461,
         "player": "Natsumi Kawaguchi",
         "age": 24,
         "country": "JPN",
         "points": 125
     },
     {
-        "rank": 459,
+        "rank": 462,
         "player": "Kaja Juvan",
         "age": 26,
         "country": "SLO",
         "points": 124
     },
     {
-        "rank": 460,
+        "rank": 463,
         "player": "Cagla Buyukakcay",
         "age": 37,
         "country": "TUR",
         "points": 124
     },
     {
-        "rank": 461,
-        "player": "Maria Sara Popa",
-        "age": 21,
-        "country": "ROU",
-        "points": 124
-    },
-    {
-        "rank": 462,
-        "player": "Daria Yesypchuk",
-        "age": 21,
-        "country": "UKR",
-        "points": 124
-    },
-    {
-        "rank": 463,
-        "player": "Camilla Zanolini",
-        "age": 23,
-        "country": "ITA",
-        "points": 124
-    },
-    {
         "rank": 464,
-        "player": "Ilinca Amariei",
-        "age": 24,
-        "country": "ROU",
+        "player": "Aneta Kucmova",
+        "age": 26,
+        "country": "CZE",
         "points": 123
     },
     {
@@ -3256,2284 +3256,2284 @@
     },
     {
         "rank": 466,
+        "player": "Victoria Hu",
+        "age": 24,
+        "country": "USA",
+        "points": 123
+    },
+    {
+        "rank": 467,
         "player": "Boyoung Jeong",
         "age": 23,
         "country": "KOR",
         "points": 123
     },
     {
-        "rank": 467,
+        "rank": 468,
         "player": "Celia Cervino Ruiz",
         "age": 29,
         "country": "ESP",
         "points": 123
     },
     {
-        "rank": 468,
+        "rank": 469,
         "player": "Margaux Maquet",
         "age": 25,
         "country": "BEL",
         "points": 123
     },
     {
-        "rank": 469,
+        "rank": 470,
+        "player": "Victoria Rodriguez",
+        "age": 31,
+        "country": "MEX",
+        "points": 122
+    },
+    {
+        "rank": 471,
         "player": "Maria Urrutia",
         "age": 25,
         "country": "ARG",
         "points": 122
     },
     {
-        "rank": 470,
+        "rank": 472,
         "player": "Ekaterina Maklakova",
         "age": 22,
         "country": "RUS",
         "points": 122
     },
     {
-        "rank": 471,
+        "rank": 473,
+        "player": "Hibah Shaikh",
+        "age": 24,
+        "country": "USA",
+        "points": 122
+    },
+    {
+        "rank": 474,
         "player": "Amelia Honer",
         "age": 23,
         "country": "USA",
         "points": 121
     },
     {
-        "rank": 472,
+        "rank": 475,
+        "player": "Ilinca Amariei",
+        "age": 24,
+        "country": "ROU",
+        "points": 120
+    },
+    {
+        "rank": 476,
         "player": "Giulia Safina Popa",
         "age": 17,
         "country": "ROU",
         "points": 120
     },
     {
-        "rank": 473,
+        "rank": 477,
         "player": "Laura Hietaranta",
         "age": 22,
         "country": "FIN",
         "points": 119
     },
     {
-        "rank": 474,
+        "rank": 478,
         "player": "Kristina Kroitor",
-        "age": 19,
+        "age": 20,
         "country": "RUS",
         "points": 118
     },
     {
-        "rank": 475,
+        "rank": 479,
         "player": "Anouck Vrancken Peeters",
         "age": 23,
         "country": "NED",
         "points": 117
     },
     {
-        "rank": 476,
+        "rank": 480,
         "player": "Eryn Cayetano",
         "age": 25,
         "country": "USA",
         "points": 117
     },
     {
-        "rank": 477,
+        "rank": 481,
         "player": "Adrienn Nagy",
         "age": 25,
         "country": "HUN",
         "points": 116
     },
     {
-        "rank": 478,
+        "rank": 482,
         "player": "Isis Louise Van Den Broek",
         "age": 20,
         "country": "NED",
         "points": 116
     },
     {
-        "rank": 479,
+        "rank": 483,
         "player": "Thea Frodin",
-        "age": 17,
+        "age": 18,
         "country": "USA",
         "points": 115
     },
     {
-        "rank": 480,
+        "rank": 484,
         "player": "Viola Turini",
         "age": 21,
         "country": "ITA",
         "points": 115
     },
     {
-        "rank": 481,
+        "rank": 485,
         "player": "Nina Radovanovic",
         "age": 23,
         "country": "FRA",
         "points": 115
     },
     {
-        "rank": 482,
+        "rank": 486,
         "player": "Jenna Defalco",
         "age": 24,
         "country": "USA",
         "points": 115
     },
     {
-        "rank": 483,
+        "rank": 487,
         "player": "Ena Shibahara",
         "age": 28,
         "country": "JPN",
         "points": 114
     },
     {
-        "rank": 484,
+        "rank": 488,
         "player": "Tatiana Pieri",
         "age": 27,
         "country": "ITA",
         "points": 114
     },
     {
-        "rank": 485,
+        "rank": 489,
         "player": "Alana Subasic",
         "age": 19,
         "country": "AUS",
         "points": 113
     },
     {
-        "rank": 486,
+        "rank": 490,
         "player": "Annika Penickova",
         "age": 17,
         "country": "USA",
         "points": 113
     },
     {
-        "rank": 487,
+        "rank": 491,
         "player": "Maaya Rajeshwaran Revathi",
         "age": 17,
         "country": "IND",
         "points": 113
     },
     {
-        "rank": 488,
+        "rank": 492,
         "player": "Pia Lovric",
         "age": 24,
         "country": "SLO",
         "points": 113
     },
     {
-        "rank": 489,
+        "rank": 493,
         "player": "Nauhany Vitoria Leme Da Silva",
         "age": 16,
         "country": "BRA",
         "points": 112
     },
     {
-        "rank": 490,
+        "rank": 494,
         "player": "Alana Smith",
         "age": 27,
         "country": "USA",
         "points": 112
     },
     {
-        "rank": 491,
+        "rank": 495,
         "player": "Gaia  Maduzzi",
         "age": 20,
         "country": "ITA",
         "points": 111
     },
     {
-        "rank": 492,
+        "rank": 496,
         "player": "Marta Lombardini",
         "age": 23,
         "country": "ITA",
         "points": 110
     },
     {
-        "rank": 493,
+        "rank": 497,
         "player": "Amarissa Toth",
         "age": 23,
         "country": "HUN",
         "points": 110
     },
     {
-        "rank": 494,
+        "rank": 498,
         "player": "Franziska Sziedat",
         "age": 26,
         "country": "GER",
         "points": 110
     },
     {
-        "rank": 495,
+        "rank": 499,
+        "player": "Ekaterina Tupitsyna",
+        "age": 18,
+        "country": "RUS",
+        "points": 110
+    },
+    {
+        "rank": 500,
         "player": "Lucie Petruzelova",
         "age": 24,
         "country": "CZE",
         "points": 110
     },
     {
-        "rank": 496,
-        "player": "Reina Goto",
-        "age": 19,
-        "country": "JPN",
-        "points": 110
-    },
-    {
-        "rank": 497,
+        "rank": 501,
         "player": "Clara Vlasselaer",
         "age": 25,
         "country": "BEL",
         "points": 110
     },
     {
-        "rank": 498,
+        "rank": 502,
         "player": "Astrid Cirotte",
         "age": 23,
         "country": "FRA",
         "points": 109
     },
     {
-        "rank": 499,
+        "rank": 503,
         "player": "Chelsea Fontenel",
         "age": 22,
         "country": "SUI",
         "points": 109
     },
     {
-        "rank": 500,
+        "rank": 504,
         "player": "Isabella Maria Serban",
         "age": 20,
         "country": "ITA",
         "points": 108
     },
     {
-        "rank": 501,
-        "player": "Victoria Rodriguez",
-        "age": 31,
-        "country": "MEX",
-        "points": 108
-    },
-    {
-        "rank": 502,
+        "rank": 505,
         "player": "Denislava Glushkova",
         "age": 22,
         "country": "BUL",
         "points": 108
     },
     {
-        "rank": 503,
-        "player": "Connie Ma",
-        "age": 23,
-        "country": "USA",
-        "points": 108
-    },
-    {
-        "rank": 504,
+        "rank": 506,
         "player": "Luciana Moyano",
         "age": 21,
         "country": "ARG",
         "points": 108
     },
     {
-        "rank": 505,
+        "rank": 507,
         "player": "Kristina Penickova",
         "age": 17,
         "country": "USA",
         "points": 107
     },
     {
-        "rank": 506,
+        "rank": 508,
         "player": "Andreea Prisacariu",
         "age": 26,
         "country": "ROU",
         "points": 107
     },
     {
-        "rank": 507,
+        "rank": 509,
+        "player": "Reina Goto",
+        "age": 19,
+        "country": "JPN",
+        "points": 107
+    },
+    {
+        "rank": 510,
+        "player": "Janae Preston",
+        "age": 16,
+        "country": "USA",
+        "points": 106
+    },
+    {
+        "rank": 511,
         "player": "Ida Wobker",
         "age": 16,
         "country": "GER",
         "points": 106
     },
     {
-        "rank": 508,
-        "player": "Yuno Kitahara",
-        "age": 20,
-        "country": "JPN",
-        "points": 106
+        "rank": 512,
+        "player": "Ksenia Efremova",
+        "age": 17,
+        "country": "FRA",
+        "points": 104
     },
     {
-        "rank": 509,
+        "rank": 513,
         "player": "Jasmijn Gimbrere",
         "age": 25,
         "country": "NED",
         "points": 104
     },
     {
-        "rank": 510,
+        "rank": 514,
+        "player": "Yuno Kitahara",
+        "age": 20,
+        "country": "JPN",
+        "points": 104
+    },
+    {
+        "rank": 515,
         "player": "Tilwith Di Girolami",
         "age": 23,
         "country": "BEL",
         "points": 104
     },
     {
-        "rank": 511,
+        "rank": 516,
         "player": "Misaki Matsuda",
         "age": 28,
         "country": "JPN",
         "points": 103
     },
     {
-        "rank": 512,
+        "rank": 517,
+        "player": "Dune Vaissaud",
+        "age": 19,
+        "country": "FRA",
+        "points": 103
+    },
+    {
+        "rank": 518,
         "player": "Evialina Laskevich",
         "age": 22,
         "country": "BLR",
         "points": 103
     },
     {
-        "rank": 513,
+        "rank": 519,
         "player": "Felitsata Dorofeeva-Rybas",
         "age": 17,
         "country": "RUS",
         "points": 103
     },
     {
-        "rank": 514,
+        "rank": 520,
+        "player": "Thasaporn Naklo",
+        "age": 25,
+        "country": "THA",
+        "points": 103
+    },
+    {
+        "rank": 521,
         "player": "Nellie Taraba Wallberg",
         "age": 19,
         "country": "SWE",
         "points": 103
     },
     {
-        "rank": 515,
-        "player": "Julia Adams",
-        "age": 27,
-        "country": "USA",
-        "points": 103
-    },
-    {
-        "rank": 516,
+        "rank": 522,
         "player": "Ekaterina Yashina",
         "age": 33,
         "country": "RUS",
         "points": 102
     },
     {
-        "rank": 517,
+        "rank": 523,
+        "player": "Junhan Zhang",
+        "age": 19,
+        "country": "CHN",
+        "points": 102
+    },
+    {
+        "rank": 524,
         "player": "Eri Shimizu",
         "age": 28,
         "country": "JPN",
         "points": 102
     },
     {
-        "rank": 518,
-        "player": "Aneta Kucmova",
-        "age": 26,
-        "country": "CZE",
-        "points": 102
-    },
-    {
-        "rank": 519,
-        "player": "Ekaterina Tupitsyna",
-        "age": 18,
-        "country": "RUS",
-        "points": 102
-    },
-    {
-        "rank": 520,
+        "rank": 525,
         "player": "Sayaka Ishii",
         "age": 21,
         "country": "JPN",
         "points": 101
     },
     {
-        "rank": 521,
+        "rank": 526,
         "player": "Anna Rogers",
         "age": 28,
         "country": "USA",
         "points": 101
     },
     {
-        "rank": 522,
-        "player": "Yara Bartashevich",
-        "age": 21,
-        "country": "FRA",
-        "points": 101
-    },
-    {
-        "rank": 523,
-        "player": "Victoria Hu",
-        "age": 24,
+        "rank": 527,
+        "player": "Rasheeda Mcadoo",
+        "age": 31,
         "country": "USA",
         "points": 100
     },
     {
-        "rank": 524,
+        "rank": 528,
         "player": "Anastasija Cvetkovic",
         "age": 18,
         "country": "SRB",
         "points": 100
     },
     {
-        "rank": 525,
+        "rank": 529,
+        "player": "Julia Adams",
+        "age": 27,
+        "country": "USA",
+        "points": 100
+    },
+    {
+        "rank": 530,
         "player": "Ekaterina Kazionova",
         "age": 27,
         "country": "RUS",
         "points": 99
     },
     {
-        "rank": 526,
+        "rank": 531,
+        "player": "Ana Candiotto",
+        "age": 22,
+        "country": "BRA",
+        "points": 99
+    },
+    {
+        "rank": 532,
         "player": "Vittoria Paganetti",
         "age": 20,
         "country": "ITA",
         "points": 99
     },
     {
-        "rank": 527,
+        "rank": 533,
         "player": "Antonia Stoyanov",
         "age": 17,
         "country": "NED",
         "points": 99
     },
     {
-        "rank": 528,
+        "rank": 534,
+        "player": "Patcharin Cheapchandej",
+        "age": 32,
+        "country": "THA",
+        "points": 99
+    },
+    {
+        "rank": 535,
         "player": "Valeria Savinykh",
         "age": 35,
         "country": "RUS",
         "points": 98
     },
     {
-        "rank": 529,
-        "player": "Julie Belgraver",
-        "age": 24,
-        "country": "FRA",
-        "points": 98
-    },
-    {
-        "rank": 530,
-        "player": "Janae Preston",
-        "age": 16,
-        "country": "USA",
-        "points": 98
-    },
-    {
-        "rank": 531,
+        "rank": 536,
         "player": "Dunja Maric",
         "age": 20,
         "country": "SRB",
         "points": 98
     },
     {
-        "rank": 532,
+        "rank": 537,
         "player": "Jana Otzipka",
         "age": 21,
         "country": "BEL",
         "points": 98
     },
     {
-        "rank": 533,
+        "rank": 538,
         "player": "Tiantsoa Rakotomanga Rajaonah",
         "age": 21,
         "country": "FRA",
         "points": 97
     },
     {
-        "rank": 534,
+        "rank": 539,
         "player": "Clervie Ngounoue",
         "age": 20,
         "country": "USA",
         "points": 97
     },
     {
-        "rank": 535,
-        "player": "Junhan Zhang",
-        "age": 19,
-        "country": "CHN",
-        "points": 97
-    },
-    {
-        "rank": 536,
-        "player": "Nahia Berecoechea",
-        "age": 22,
+        "rank": 540,
+        "player": "Astrid Lew Yan Foon",
+        "age": 21,
         "country": "FRA",
         "points": 97
     },
     {
-        "rank": 537,
-        "player": "Thasaporn Naklo",
-        "age": 25,
-        "country": "THA",
-        "points": 97
-    },
-    {
-        "rank": 538,
+        "rank": 541,
         "player": "Josy Daems",
         "age": 20,
         "country": "GER",
         "points": 97
     },
     {
-        "rank": 539,
-        "player": "Yasmine Mansouri",
-        "age": 25,
-        "country": "FRA",
-        "points": 96
-    },
-    {
-        "rank": 540,
+        "rank": 542,
         "player": "Iva Ivanova ",
         "age": 20,
         "country": "BUL",
         "points": 96
     },
     {
-        "rank": 541,
+        "rank": 543,
         "player": "Mara Guth",
         "age": 23,
         "country": "GER",
         "points": 96
     },
     {
-        "rank": 542,
+        "rank": 544,
         "player": "Yasmin Ezzat",
         "age": 23,
         "country": "EGY",
         "points": 96
     },
     {
-        "rank": 543,
+        "rank": 545,
         "player": "Eva Voracek",
         "age": 27,
         "country": "GER",
         "points": 96
     },
     {
-        "rank": 544,
+        "rank": 546,
         "player": "Chenting Zhu",
         "age": 19,
         "country": "CHN",
         "points": 95
     },
     {
-        "rank": 545,
+        "rank": 547,
         "player": "Maria Martinez Vaquero",
         "age": 24,
         "country": "ESP",
         "points": 95
     },
     {
-        "rank": 546,
-        "player": "Dune Vaissaud",
-        "age": 19,
-        "country": "FRA",
+        "rank": 548,
+        "player": "Luiza Fullana",
+        "age": 25,
+        "country": "BRA",
         "points": 95
     },
     {
-        "rank": 547,
+        "rank": 549,
+        "player": "Julie Belgraver",
+        "age": 24,
+        "country": "FRA",
+        "points": 94
+    },
+    {
+        "rank": 550,
         "player": "Deniz Dilek",
         "age": 19,
         "country": "TUR",
         "points": 94
     },
     {
-        "rank": 548,
+        "rank": 551,
+        "player": "Yasmine Mansouri",
+        "age": 25,
+        "country": "FRA",
+        "points": 94
+    },
+    {
+        "rank": 552,
         "player": "Ayano Shimizu",
         "age": 28,
         "country": "JPN",
         "points": 94
     },
     {
-        "rank": 549,
+        "rank": 553,
+        "player": "Mariella Thamm",
+        "age": 17,
+        "country": "GER",
+        "points": 94
+    },
+    {
+        "rank": 554,
         "player": "Lina Glushko",
         "age": 26,
         "country": "ISR",
         "points": 94
     },
     {
-        "rank": 550,
+        "rank": 555,
         "player": "Neus Torner Sensano",
         "age": 19,
         "country": "ESP",
         "points": 94
     },
     {
-        "rank": 551,
+        "rank": 556,
+        "player": "Yuliya Perapekhina",
+        "age": 18,
+        "country": "BLR",
+        "points": 94
+    },
+    {
+        "rank": 557,
         "player": "Yuliya Hatouka",
         "age": 26,
         "country": "BLR",
         "points": 94
     },
     {
-        "rank": 552,
+        "rank": 558,
         "player": "Matilde Paoletti",
         "age": 23,
         "country": "ITA",
         "points": 94
     },
     {
-        "rank": 553,
+        "rank": 559,
         "player": "Natalija Senic",
         "age": 23,
         "country": "SRB",
         "points": 94
     },
     {
-        "rank": 554,
+        "rank": 560,
         "player": "Ana Grubor",
         "age": 22,
         "country": "CAN",
         "points": 93
     },
     {
-        "rank": 555,
-        "player": "Patcharin Cheapchandej",
-        "age": 32,
-        "country": "THA",
+        "rank": 561,
+        "player": "Yara Bartashevich",
+        "age": 21,
+        "country": "FRA",
         "points": 93
     },
     {
-        "rank": 556,
+        "rank": 562,
+        "player": "Barbara Gatica",
+        "age": 30,
+        "country": "CHI",
+        "points": 93
+    },
+    {
+        "rank": 563,
         "player": "Jo-Yee Chan",
         "age": 22,
         "country": "USA",
         "points": 93
     },
     {
-        "rank": 557,
+        "rank": 564,
+        "player": "Laima Vladson",
+        "age": 19,
+        "country": "UZB",
+        "points": 93
+    },
+    {
+        "rank": 565,
+        "player": "Beatrice Ricci",
+        "age": 23,
+        "country": "ITA",
+        "points": 92
+    },
+    {
+        "rank": 566,
         "player": "Victoria Allen",
         "age": 25,
         "country": "GBR",
         "points": 92
     },
     {
-        "rank": 558,
-        "player": "Barbara Gatica",
-        "age": 30,
-        "country": "CHI",
-        "points": 92
-    },
-    {
-        "rank": 559,
-        "player": "Rasheeda Mcadoo",
-        "age": 31,
-        "country": "USA",
-        "points": 92
-    },
-    {
-        "rank": 560,
-        "player": "Oceane Babel",
+        "rank": 567,
+        "player": "Nahia Berecoechea",
         "age": 22,
         "country": "FRA",
         "points": 92
     },
     {
-        "rank": 561,
+        "rank": 568,
         "player": "Kamonwan Yodpetch",
         "age": 19,
         "country": "THA",
         "points": 92
     },
     {
-        "rank": 562,
+        "rank": 569,
         "player": "Sarah Iliev",
         "age": 20,
         "country": "FRA",
         "points": 91
     },
     {
-        "rank": 563,
+        "rank": 570,
         "player": "Eunhye Lee",
         "age": 26,
         "country": "KOR",
         "points": 90
     },
     {
-        "rank": 564,
+        "rank": 571,
         "player": "Erika Sema",
         "age": 38,
         "country": "JPN",
         "points": 90
     },
     {
-        "rank": 565,
+        "rank": 572,
+        "player": "Carolina  Bohrer Martins",
+        "age": 19,
+        "country": "BRA",
+        "points": 90
+    },
+    {
+        "rank": 573,
+        "player": "Mia Wan",
+        "age": 20,
+        "country": "AUS",
+        "points": 89
+    },
+    {
+        "rank": 574,
         "player": "Eliz Maloney",
         "age": 26,
         "country": "GBR",
         "points": 89
     },
     {
-        "rank": 566,
-        "player": "Beatrice Ricci",
+        "rank": 575,
+        "player": "Chia Yi Tsao",
         "age": 23,
-        "country": "ITA",
-        "points": 88
+        "country": "TPE",
+        "points": 89
     },
     {
-        "rank": 567,
+        "rank": 576,
         "player": "Sarah Van Emst",
         "age": 22,
         "country": "NED",
         "points": 88
     },
     {
-        "rank": 568,
-        "player": "Luiza Fullana",
-        "age": 25,
-        "country": "BRA",
+        "rank": 577,
+        "player": "Oceane Babel",
+        "age": 22,
+        "country": "FRA",
         "points": 87
     },
     {
-        "rank": 569,
+        "rank": 578,
+        "player": "Aunchisa Chanta",
+        "age": 24,
+        "country": "THA",
+        "points": 87
+    },
+    {
+        "rank": 579,
         "player": "Andre Lukosiute",
         "age": 25,
         "country": "LTU",
         "points": 87
     },
     {
-        "rank": 570,
+        "rank": 580,
         "player": "Karla Popovic",
         "age": 31,
         "country": "CRO",
         "points": 87
     },
     {
-        "rank": 571,
+        "rank": 581,
         "player": "Anna Petkovic",
         "age": 21,
         "country": "GER",
         "points": 86
     },
     {
-        "rank": 572,
-        "player": "Yuliya Perapekhina",
-        "age": 18,
-        "country": "BLR",
-        "points": 86
-    },
-    {
-        "rank": 573,
-        "player": "Chia Yi Tsao",
-        "age": 23,
-        "country": "TPE",
-        "points": 86
-    },
-    {
-        "rank": 574,
-        "player": "Laima Vladson",
-        "age": 19,
-        "country": "UZB",
-        "points": 86
-    },
-    {
-        "rank": 575,
-        "player": "Ana Candiotto",
-        "age": 22,
-        "country": "BRA",
-        "points": 85
-    },
-    {
-        "rank": 576,
+        "rank": 582,
         "player": "Julie Pastikova",
         "age": 18,
         "country": "CZE",
         "points": 85
     },
     {
-        "rank": 577,
+        "rank": 583,
         "player": "Daria Kuczer",
         "age": 27,
         "country": "POL",
         "points": 85
     },
     {
-        "rank": 578,
+        "rank": 584,
         "player": "Jana Hossam Salah",
         "age": 19,
         "country": "EGY",
         "points": 85
     },
     {
-        "rank": 579,
+        "rank": 585,
+        "player": "Ashley Lahey",
+        "age": 27,
+        "country": "USA",
+        "points": 85
+    },
+    {
+        "rank": 586,
+        "player": "Sofia Rojas",
+        "age": 24,
+        "country": "USA",
+        "points": 85
+    },
+    {
+        "rank": 587,
         "player": "Eva Guerrero Alvarez",
         "age": 27,
         "country": "ESP",
         "points": 84
     },
     {
-        "rank": 580,
-        "player": "Sofia Rojas",
-        "age": 24,
-        "country": "USA",
-        "points": 84
-    },
-    {
-        "rank": 581,
-        "player": "Aunchisa Chanta",
-        "age": 24,
-        "country": "THA",
-        "points": 84
-    },
-    {
-        "rank": 582,
-        "player": "Tara Wuerth",
-        "age": 24,
-        "country": "CRO",
-        "points": 83
-    },
-    {
-        "rank": 583,
-        "player": "Astrid Lew Yan Foon",
-        "age": 21,
-        "country": "FRA",
-        "points": 83
-    },
-    {
-        "rank": 584,
+        "rank": 588,
         "player": "Mathilde Lollia",
         "age": 26,
         "country": "FRA",
         "points": 83
     },
     {
-        "rank": 585,
+        "rank": 589,
         "player": "Gina Dittmann",
         "age": 24,
         "country": "GER",
         "points": 83
     },
     {
-        "rank": 586,
+        "rank": 590,
         "player": "Demi Tran",
         "age": 26,
         "country": "NED",
         "points": 83
     },
     {
-        "rank": 587,
+        "rank": 591,
         "player": "Alina Trynkina",
         "age": 24,
         "country": "RUS",
         "points": 83
     },
     {
-        "rank": 588,
+        "rank": 592,
         "player": "Irina Balus",
         "age": 21,
         "country": "SVK",
         "points": 83
     },
     {
-        "rank": 589,
+        "rank": 593,
         "player": "Michika Ozeki",
         "age": 34,
         "country": "JPN",
         "points": 83
     },
     {
-        "rank": 590,
-        "player": "Mia Wan",
-        "age": 20,
-        "country": "AUS",
-        "points": 83
-    },
-    {
-        "rank": 591,
+        "rank": 594,
         "player": "Luna Maria Cinalli",
         "age": 18,
         "country": "ARG",
         "points": 82
     },
     {
-        "rank": 592,
-        "player": "Carolina  Bohrer Martins",
-        "age": 19,
-        "country": "BRA",
-        "points": 82
-    },
-    {
-        "rank": 593,
+        "rank": 595,
         "player": "Linea Bajraliu",
         "age": 19,
         "country": "SWE",
         "points": 81
     },
     {
-        "rank": 594,
+        "rank": 596,
         "player": "Ha Eum Lee",
         "age": 18,
         "country": "KOR",
         "points": 81
     },
     {
-        "rank": 595,
+        "rank": 597,
         "player": "Yuhan Wang",
         "age": 19,
         "country": "CHN",
         "points": 80
     },
     {
-        "rank": 596,
+        "rank": 598,
         "player": "Adithya Karunaratne",
         "age": 25,
         "country": "HKG",
         "points": 80
     },
     {
-        "rank": 597,
+        "rank": 599,
         "player": "Ekaterina Ovcharenko",
         "age": 25,
         "country": "RUS",
         "points": 79
     },
     {
-        "rank": 598,
+        "rank": 600,
         "player": "Carolina Kuhl",
         "age": 21,
         "country": "GER",
         "points": 79
     },
     {
-        "rank": 599,
+        "rank": 601,
         "player": "Ya Yi Yang",
         "age": 22,
         "country": "TPE",
         "points": 79
     },
     {
-        "rank": 600,
+        "rank": 602,
         "player": "Maria Pankratova",
         "age": 20,
         "country": "RUS",
         "points": 79
     },
     {
-        "rank": 601,
+        "rank": 603,
         "player": "Ankita Raina",
         "age": 33,
         "country": "IND",
         "points": 78
     },
     {
-        "rank": 602,
+        "rank": 604,
         "player": "Enola Chiesa",
         "age": 26,
         "country": "ITA",
         "points": 78
     },
     {
-        "rank": 603,
+        "rank": 605,
         "player": "Sofia Cabezas Dominguez",
         "age": 24,
         "country": "VEN",
         "points": 78
     },
     {
-        "rank": 604,
+        "rank": 606,
         "player": "Venus Williams",
         "age": 46,
         "country": "USA",
         "points": 77
     },
     {
-        "rank": 605,
+        "rank": 607,
         "player": "Bella Payne",
         "age": 19,
         "country": "USA",
         "points": 77
     },
     {
-        "rank": 606,
+        "rank": 608,
         "player": "Leyla Britez Risso",
         "age": 22,
         "country": "PAR",
         "points": 77
     },
     {
-        "rank": 607,
+        "rank": 609,
         "player": "Ann Akasha Ceuca",
         "age": 20,
         "country": "GER",
         "points": 77
     },
     {
-        "rank": 608,
+        "rank": 610,
+        "player": "Yushan Shao",
+        "age": 17,
+        "country": "CHN",
+        "points": 76
+    },
+    {
+        "rank": 611,
         "player": "Carmen Andreea  Herea",
         "age": 21,
         "country": "ROU",
         "points": 76
     },
     {
-        "rank": 609,
-        "player": "Cristiana  Todoni",
-        "age": 20,
-        "country": "ROU",
+        "rank": 612,
+        "player": "Marianna Argyrokastriti",
+        "age": 25,
+        "country": "GRE",
         "points": 76
     },
     {
-        "rank": 610,
+        "rank": 613,
         "player": "Emma Kamper",
         "age": 22,
         "country": "DEN",
         "points": 76
     },
     {
-        "rank": 611,
-        "player": "Angelica Raggi",
-        "age": 28,
-        "country": "ITA",
-        "points": 76
-    },
-    {
-        "rank": 612,
+        "rank": 614,
         "player": "Camilla Gennaro",
         "age": 23,
         "country": "ITA",
         "points": 76
     },
     {
-        "rank": 613,
+        "rank": 615,
+        "player": "Angelica Raggi",
+        "age": 28,
+        "country": "ITA",
+        "points": 76
+    },
+    {
+        "rank": 616,
+        "player": "Yu Jun Lin",
+        "age": 16,
+        "country": "CHN",
+        "points": 75
+    },
+    {
+        "rank": 617,
+        "player": "Tara Wuerth",
+        "age": 24,
+        "country": "CRO",
+        "points": 75
+    },
+    {
+        "rank": 618,
         "player": "Briana Szabo",
         "age": 21,
         "country": "ROU",
         "points": 75
     },
     {
-        "rank": 614,
+        "rank": 619,
         "player": "Sae Noguchi",
         "age": 19,
         "country": "JPN",
         "points": 75
     },
     {
-        "rank": 615,
-        "player": "Daria Zelinskaya",
-        "age": 22,
-        "country": "RUS",
-        "points": 74
-    },
-    {
-        "rank": 616,
+        "rank": 620,
         "player": "Kisa Yoshioka",
         "age": 26,
         "country": "JPN",
         "points": 74
     },
     {
-        "rank": 617,
+        "rank": 621,
         "player": "Jennifer Brady",
         "age": 31,
         "country": "USA",
         "points": 73
     },
     {
-        "rank": 618,
+        "rank": 622,
         "player": "Haley Giavara",
         "age": 26,
         "country": "USA",
         "points": 73
     },
     {
-        "rank": 619,
-        "player": "Ashley Lahey",
-        "age": 27,
-        "country": "USA",
+        "rank": 623,
+        "player": "Daria Zelinskaya",
+        "age": 22,
+        "country": "RUS",
         "points": 73
     },
     {
-        "rank": 620,
+        "rank": 624,
+        "player": "Cristiana  Todoni",
+        "age": 20,
+        "country": "ROU",
+        "points": 73
+    },
+    {
+        "rank": 625,
+        "player": "Julia Konishi Camargo Silva",
+        "age": 26,
+        "country": "BRA",
+        "points": 73
+    },
+    {
+        "rank": 626,
         "player": "Mimi Xu",
         "age": 19,
         "country": "GBR",
         "points": 72
     },
     {
-        "rank": 621,
-        "player": "Yushan Shao",
-        "age": 17,
-        "country": "CHN",
-        "points": 72
-    },
-    {
-        "rank": 622,
+        "rank": 627,
         "player": "Francesca Gandolfi",
         "age": 20,
         "country": "ITA",
         "points": 72
     },
     {
-        "rank": 623,
+        "rank": 628,
         "player": "Kateryna Lazarenko",
         "age": 22,
         "country": "UKR",
         "points": 72
     },
     {
-        "rank": 624,
+        "rank": 629,
+        "player": "Gyeong Seo Lee",
+        "age": 21,
+        "country": "KOR",
+        "points": 72
+    },
+    {
+        "rank": 630,
         "player": "Elza Tomase",
         "age": 24,
         "country": "LAT",
         "points": 72
     },
     {
-        "rank": 625,
+        "rank": 631,
         "player": "Maria Lazarenko",
         "age": 18,
         "country": "UKR",
         "points": 72
     },
     {
-        "rank": 626,
+        "rank": 632,
         "player": "Elena Korokozidi",
         "age": 23,
         "country": "GRE",
         "points": 72
     },
     {
-        "rank": 627,
+        "rank": 633,
         "player": "Anna Snigireva",
-        "age": 18,
+        "age": 19,
         "country": "RUS",
         "points": 72
     },
     {
-        "rank": 628,
-        "player": "Ksenia Efremova",
-        "age": 17,
+        "rank": 634,
+        "player": "Liv Boulard",
+        "age": 18,
         "country": "FRA",
         "points": 71
     },
     {
-        "rank": 629,
+        "rank": 635,
         "player": "Marjorie Souza",
         "age": 23,
         "country": "BRA",
         "points": 71
     },
     {
-        "rank": 630,
+        "rank": 636,
         "player": "Zeel Desai",
         "age": 27,
         "country": "IND",
         "points": 71
     },
     {
-        "rank": 631,
+        "rank": 637,
         "player": "Polina Leykina",
         "age": 32,
         "country": "RUS",
         "points": 71
     },
     {
-        "rank": 632,
+        "rank": 638,
+        "player": "Allegra Korpanec Davies",
+        "age": 19,
+        "country": "GBR",
+        "points": 71
+    },
+    {
+        "rank": 639,
         "player": "Rebecca Marino",
         "age": 36,
         "country": "CAN",
         "points": 69
     },
     {
-        "rank": 633,
+        "rank": 640,
         "player": "Indianna Spink",
         "age": 24,
         "country": "GBR",
         "points": 69
     },
     {
-        "rank": 634,
+        "rank": 641,
+        "player": "Diana-Ioana Simionescu",
+        "age": 19,
+        "country": "ROU",
+        "points": 69
+    },
+    {
+        "rank": 642,
         "player": "Lourdes Ayala",
         "age": 20,
         "country": "ARG",
         "points": 68
     },
     {
-        "rank": 635,
+        "rank": 643,
         "player": "Maria Herazo",
         "age": 29,
         "country": "COL",
         "points": 68
     },
     {
-        "rank": 636,
+        "rank": 644,
         "player": "Alja Senica",
         "age": 18,
         "country": "SLO",
         "points": 68
     },
     {
-        "rank": 637,
+        "rank": 645,
         "player": "Amelie Van Impe",
         "age": 22,
         "country": "BEL",
         "points": 68
     },
     {
-        "rank": 638,
-        "player": "Julia Konishi Camargo Silva",
-        "age": 26,
-        "country": "BRA",
-        "points": 68
-    },
-    {
-        "rank": 639,
+        "rank": 646,
         "player": "Rebecca Munk Mortensen",
         "age": 21,
         "country": "DEN",
         "points": 68
     },
     {
-        "rank": 640,
-        "player": "Yu Jun Lin",
-        "age": 16,
-        "country": "CHN",
-        "points": 67
+        "rank": 647,
+        "player": "Mayuka Aikawa",
+        "age": 28,
+        "country": "JPN",
+        "points": 68
     },
     {
-        "rank": 641,
+        "rank": 648,
         "player": "Shilin Xu",
         "age": 28,
         "country": "CHN",
         "points": 67
     },
     {
-        "rank": 642,
+        "rank": 649,
         "player": "Josefina Estevez",
-        "age": 18,
+        "age": 19,
         "country": "ARG",
         "points": 67
-    },
-    {
-        "rank": 643,
-        "player": "Diana-Ioana Simionescu",
-        "age": 19,
-        "country": "ROU",
-        "points": 67
-    },
-    {
-        "rank": 644,
-        "player": "Merel Hoedt",
-        "age": 27,
-        "country": "NED",
-        "points": 67
-    },
-    {
-        "rank": 645,
-        "player": "Yuriko Lily Miyazaki",
-        "age": 31,
-        "country": "GBR",
-        "points": 66
-    },
-    {
-        "rank": 646,
-        "player": "Katy Dunne",
-        "age": 31,
-        "country": "GBR",
-        "points": 66
-    },
-    {
-        "rank": 647,
-        "player": "Dalayna Hewitt",
-        "age": 26,
-        "country": "USA",
-        "points": 66
-    },
-    {
-        "rank": 648,
-        "player": "Marianna Argyrokastriti",
-        "age": 25,
-        "country": "GRE",
-        "points": 66
-    },
-    {
-        "rank": 649,
-        "player": "Arianna Zucchini",
-        "age": 23,
-        "country": "ITA",
-        "points": 66
     },
     {
         "rank": 650,
         "player": "Matilde Mariani",
         "age": 24,
         "country": "ITA",
-        "points": 66
+        "points": 67
     },
     {
         "rank": 651,
+        "player": "Merel Hoedt",
+        "age": 27,
+        "country": "NED",
+        "points": 67
+    },
+    {
+        "rank": 652,
+        "player": "Yuriko Lily Miyazaki",
+        "age": 31,
+        "country": "GBR",
+        "points": 66
+    },
+    {
+        "rank": 653,
+        "player": "Dalayna Hewitt",
+        "age": 26,
+        "country": "USA",
+        "points": 66
+    },
+    {
+        "rank": 654,
+        "player": "Arianna Zucchini",
+        "age": 23,
+        "country": "ITA",
+        "points": 66
+    },
+    {
+        "rank": 655,
         "player": "Sonja Zhenikhova",
         "age": 18,
         "country": "GER",
         "points": 66
     },
     {
-        "rank": 652,
+        "rank": 656,
         "player": "Anastasiia Firman",
         "age": 19,
         "country": "UKR",
         "points": 66
     },
     {
-        "rank": 653,
+        "rank": 657,
         "player": "Anastasia Pavlyuchenkova",
         "age": 35,
         "country": "RUS",
         "points": 65
     },
     {
-        "rank": 654,
+        "rank": 658,
         "player": "Tian Jialin",
         "age": 20,
         "country": "CHN",
         "points": 65
     },
     {
-        "rank": 655,
+        "rank": 659,
         "player": "Ikumi Yamazaki",
         "age": 25,
         "country": "JPN",
         "points": 65
     },
     {
-        "rank": 656,
+        "rank": 660,
         "player": "Tiana Tian Deng",
         "age": 18,
         "country": "SWE",
         "points": 65
     },
     {
-        "rank": 657,
+        "rank": 661,
         "player": "Petra Sedlackova",
         "age": 25,
         "country": "CZE",
         "points": 65
     },
     {
-        "rank": 658,
+        "rank": 662,
         "player": "Maria Andrienko",
         "age": 22,
         "country": "RUS",
         "points": 65
     },
     {
-        "rank": 659,
-        "player": "Mayuka Aikawa",
-        "age": 28,
-        "country": "JPN",
-        "points": 65
-    },
-    {
-        "rank": 660,
+        "rank": 663,
         "player": "Sofia Shapatava",
         "age": 37,
         "country": "GEO",
         "points": 64
     },
     {
-        "rank": 661,
+        "rank": 664,
         "player": "Mutsumi Uemura",
         "age": 18,
         "country": "JPN",
         "points": 64
     },
     {
-        "rank": 662,
+        "rank": 665,
         "player": "Noemi Maines",
         "age": 20,
         "country": "ITA",
         "points": 64
     },
     {
-        "rank": 663,
+        "rank": 666,
+        "player": "Jessica Hinojosa Gomez",
+        "age": 29,
+        "country": "MEX",
+        "points": 63
+    },
+    {
+        "rank": 667,
         "player": "Irem Kurt",
         "age": 19,
         "country": "TUR",
         "points": 63
     },
     {
-        "rank": 664,
+        "rank": 668,
         "player": "Ksenia Smirnova",
         "age": 19,
         "country": "RUS",
         "points": 63
     },
     {
-        "rank": 665,
+        "rank": 669,
+        "player": "Capucine Jauffret",
+        "age": 18,
+        "country": "USA",
+        "points": 62
+    },
+    {
+        "rank": 670,
+        "player": "Cheuk Ying Shek",
+        "age": 21,
+        "country": "HKG",
+        "points": 62
+    },
+    {
+        "rank": 671,
         "player": "Rachel Gailis",
         "age": 22,
         "country": "USA",
         "points": 62
     },
     {
-        "rank": 666,
-        "player": "Sofia Rocchetti",
-        "age": 24,
-        "country": "ITA",
-        "points": 62
-    },
-    {
-        "rank": 667,
+        "rank": 672,
         "player": "Arina Bulatova",
         "age": 20,
         "country": "RUS",
         "points": 62
     },
     {
-        "rank": 668,
+        "rank": 673,
         "player": "Marketa Vondrousova",
         "age": 27,
         "country": "CZE",
         "points": 61
     },
     {
-        "rank": 669,
+        "rank": 674,
         "player": "Verena Meliss",
         "age": 29,
         "country": "ITA",
         "points": 61
     },
     {
-        "rank": 670,
+        "rank": 675,
+        "player": "Aishi Das",
+        "age": 18,
+        "country": "NZL",
+        "points": 61
+    },
+    {
+        "rank": 676,
         "player": "Aruzhan Sagandykova",
-        "age": 21,
+        "age": 22,
         "country": "KAZ",
         "points": 61
     },
     {
-        "rank": 671,
-        "player": "Paula Cembranos",
-        "age": 22,
-        "country": "SUI",
+        "rank": 677,
+        "player": "Yingqun Sun",
+        "age": 20,
+        "country": "CHN",
         "points": 61
     },
     {
-        "rank": 672,
+        "rank": 678,
         "player": "Kristina Novak",
         "age": 26,
         "country": "SLO",
         "points": 60
     },
     {
-        "rank": 673,
+        "rank": 679,
         "player": "Kaitlyn Carnicella",
         "age": 21,
         "country": "USA",
         "points": 60
     },
     {
-        "rank": 674,
+        "rank": 680,
         "player": "Anne Christine Lutkemeyer Obregon",
         "age": 22,
         "country": "USA",
         "points": 60
     },
     {
-        "rank": 675,
+        "rank": 681,
         "player": "Aliona Bolsova",
         "age": 29,
         "country": "ESP",
         "points": 59
     },
     {
-        "rank": 676,
-        "player": "Jessica Hinojosa Gomez",
-        "age": 29,
-        "country": "MEX",
-        "points": 59
-    },
-    {
-        "rank": 677,
-        "player": "Mariella Thamm",
-        "age": 17,
-        "country": "GER",
-        "points": 59
-    },
-    {
-        "rank": 678,
+        "rank": 682,
         "player": "Ani Amiraghyan",
         "age": 33,
         "country": "ARM",
         "points": 59
     },
     {
-        "rank": 679,
+        "rank": 683,
         "player": "Mia Horvit",
         "age": 29,
         "country": "USA",
         "points": 59
     },
     {
-        "rank": 680,
+        "rank": 684,
         "player": "Mayu Crossley",
         "age": 20,
         "country": "JPN",
         "points": 59
     },
     {
-        "rank": 681,
+        "rank": 685,
         "player": "Maria Sholokhova",
         "age": 22,
         "country": "RUS",
         "points": 59
     },
     {
-        "rank": 682,
+        "rank": 686,
         "player": "Edda Mamedova",
         "age": 20,
         "country": "RUS",
         "points": 59
     },
     {
-        "rank": 683,
+        "rank": 687,
         "player": "Alexis Nguyen",
         "age": 19,
         "country": "USA",
         "points": 59
     },
     {
-        "rank": 684,
+        "rank": 688,
+        "player": "Federica Trevisan",
+        "age": 24,
+        "country": "ITA",
+        "points": 59
+    },
+    {
+        "rank": 689,
+        "player": "Olga Danilova",
+        "age": 19,
+        "country": "CYP",
+        "points": 59
+    },
+    {
+        "rank": 690,
+        "player": "Marta Soriano Santiago",
+        "age": 20,
+        "country": "ESP",
+        "points": 59
+    },
+    {
+        "rank": 691,
         "player": "Carson Branstine",
         "age": 26,
         "country": "CAN",
         "points": 58
     },
     {
-        "rank": 685,
-        "player": "Capucine Jauffret",
-        "age": 18,
-        "country": "USA",
-        "points": 58
-    },
-    {
-        "rank": 686,
+        "rank": 692,
         "player": "Sara Cakarevic",
         "age": 29,
         "country": "FRA",
         "points": 58
     },
     {
-        "rank": 687,
+        "rank": 693,
         "player": "Asylzhan Arystanbekova",
         "age": 20,
         "country": "KAZ",
         "points": 58
     },
     {
-        "rank": 688,
-        "player": "Olga Danilova",
-        "age": 19,
-        "country": "CYP",
-        "points": 58
-    },
-    {
-        "rank": 689,
+        "rank": 694,
         "player": "Melisa Ercan",
         "age": 21,
         "country": "AUS",
         "points": 57
     },
     {
-        "rank": 690,
+        "rank": 695,
         "player": "Hong Yi Cody Wong",
         "age": 24,
         "country": "HKG",
         "points": 57
     },
     {
-        "rank": 691,
+        "rank": 696,
         "player": "Meiqi Guo",
         "age": 26,
         "country": "CHN",
         "points": 57
     },
     {
-        "rank": 692,
+        "rank": 697,
         "player": "Gergana Topalova",
         "age": 26,
         "country": "BUL",
         "points": 57
     },
     {
-        "rank": 693,
-        "player": "Gyeong Seo Lee",
-        "age": 21,
-        "country": "KOR",
-        "points": 57
-    },
-    {
-        "rank": 694,
+        "rank": 698,
         "player": "Xi Luo",
         "age": 19,
         "country": "CHN",
         "points": 57
     },
     {
-        "rank": 695,
-        "player": "Allegra Korpanec Davies",
-        "age": 19,
-        "country": "GBR",
+        "rank": 699,
+        "player": "Kallista Liu",
+        "age": 22,
+        "country": "HKG",
         "points": 57
     },
     {
-        "rank": 696,
+        "rank": 700,
         "player": "Alyssa Reguer",
         "age": 20,
         "country": "FRA",
         "points": 57
     },
     {
-        "rank": 697,
+        "rank": 701,
         "player": "Ruien Zhang",
         "age": 18,
         "country": "CHN",
         "points": 56
     },
     {
-        "rank": 698,
+        "rank": 702,
         "player": "Martina Okalova",
         "age": 29,
         "country": "SVK",
         "points": 56
     },
     {
-        "rank": 699,
+        "rank": 703,
         "player": "Tatum Evans",
         "age": 21,
         "country": "USA",
         "points": 56
     },
     {
-        "rank": 700,
+        "rank": 704,
         "player": "Lola Giza",
         "age": 19,
         "country": "GER",
         "points": 56
     },
     {
-        "rank": 701,
+        "rank": 705,
+        "player": "Thaisa Grana Pedretti",
+        "age": 27,
+        "country": "BRA",
+        "points": 56
+    },
+    {
+        "rank": 706,
+        "player": "Sofia Rocchetti",
+        "age": 24,
+        "country": "ITA",
+        "points": 56
+    },
+    {
+        "rank": 707,
         "player": "Belle Thompson",
         "age": 27,
         "country": "AUS",
         "points": 56
     },
     {
-        "rank": 702,
-        "player": "Yingqun Sun",
-        "age": 20,
-        "country": "CHN",
+        "rank": 708,
+        "player": "Paula Cembranos",
+        "age": 22,
+        "country": "SUI",
         "points": 56
     },
     {
-        "rank": 703,
+        "rank": 709,
         "player": "Nagi Hanatani",
         "age": 31,
         "country": "JPN",
         "points": 56
     },
     {
-        "rank": 704,
+        "rank": 710,
         "player": "Danka Kovinic",
         "age": 32,
         "country": "MNE",
         "points": 55
     },
     {
-        "rank": 705,
+        "rank": 711,
         "player": "Adelina Lacinova",
         "age": 18,
         "country": "LAT",
         "points": 55
     },
     {
-        "rank": 706,
+        "rank": 712,
         "player": "Ilay Yoruk",
         "age": 25,
         "country": "TUR",
         "points": 55
     },
     {
-        "rank": 707,
-        "player": "Kallista Liu",
-        "age": 22,
-        "country": "HKG",
-        "points": 55
-    },
-    {
-        "rank": 708,
+        "rank": 713,
         "player": "Federica Sacco",
         "age": 24,
         "country": "ITA",
         "points": 55
     },
     {
-        "rank": 709,
+        "rank": 714,
         "player": "Bianca Barbulescu",
         "age": 23,
         "country": "ROU",
         "points": 55
     },
     {
-        "rank": 710,
+        "rank": 715,
         "player": "Georgina Garcia Perez",
         "age": 34,
         "country": "ESP",
         "points": 54
     },
     {
-        "rank": 711,
-        "player": "Cheuk Ying Shek",
-        "age": 21,
-        "country": "HKG",
-        "points": 54
-    },
-    {
-        "rank": 712,
+        "rank": 716,
         "player": "Teodora Miron",
         "age": 17,
         "country": "ROU",
         "points": 54
     },
     {
-        "rank": 713,
+        "rank": 717,
         "player": "Dasha Ivanova",
         "age": 30,
         "country": "USA",
         "points": 54
     },
     {
-        "rank": 714,
+        "rank": 718,
         "player": "Jiangxue Han",
         "age": 25,
         "country": "CHN",
         "points": 54
     },
     {
-        "rank": 715,
-        "player": "Marta Soriano Santiago",
-        "age": 20,
-        "country": "ESP",
-        "points": 54
-    },
-    {
-        "rank": 716,
-        "player": "Federica Trevisan",
+        "rank": 719,
+        "player": "Sabine Rutlauka",
         "age": 24,
-        "country": "ITA",
+        "country": "LAT",
         "points": 53
     },
     {
-        "rank": 717,
+        "rank": 720,
+        "player": "Meritxell Teixido Garcia",
+        "age": 19,
+        "country": "ESP",
+        "points": 53
+    },
+    {
+        "rank": 721,
         "player": "Alba Rey Garcia",
         "age": 24,
         "country": "ESP",
         "points": 53
     },
     {
-        "rank": 718,
+        "rank": 722,
         "player": "Duru Soke",
         "age": 20,
         "country": "TUR",
         "points": 52
     },
     {
-        "rank": 719,
+        "rank": 723,
+        "player": "Shiho Tsujioka",
+        "age": 19,
+        "country": "JPN",
+        "points": 52
+    },
+    {
+        "rank": 724,
         "player": "Berta Passola",
         "age": 22,
         "country": "ESP",
         "points": 52
     },
     {
-        "rank": 720,
+        "rank": 725,
+        "player": "Ema Burgic",
+        "age": 34,
+        "country": "BIH",
+        "points": 52
+    },
+    {
+        "rank": 726,
         "player": "Natsuki Yoshimoto",
         "age": 23,
         "country": "JPN",
         "points": 52
     },
     {
-        "rank": 721,
+        "rank": 727,
         "player": "Oana Georgeta Simion",
         "age": 30,
         "country": "ROU",
         "points": 52
     },
     {
-        "rank": 722,
-        "player": "Liv Boulard",
-        "age": 18,
-        "country": "FRA",
-        "points": 51
-    },
-    {
-        "rank": 723,
-        "player": "Shiho Tsujioka",
-        "age": 19,
-        "country": "JPN",
-        "points": 51
-    },
-    {
-        "rank": 724,
+        "rank": 728,
         "player": "Lian Tran",
         "age": 24,
         "country": "NED",
         "points": 51
     },
     {
-        "rank": 725,
-        "player": "Meritxell Teixido Garcia",
-        "age": 19,
-        "country": "ESP",
-        "points": 51
-    },
-    {
-        "rank": 726,
+        "rank": 729,
         "player": "Teah Chavez",
         "age": 21,
         "country": "CAN",
         "points": 50
     },
     {
-        "rank": 727,
+        "rank": 730,
         "player": "Arina Arifullina",
         "age": 20,
         "country": "RUS",
         "points": 50
     },
     {
-        "rank": 728,
+        "rank": 731,
         "player": "Maayan Laron",
         "age": 19,
         "country": "ISR",
         "points": 50
     },
     {
-        "rank": 729,
+        "rank": 732,
         "player": "Eliska Tichackova",
         "age": 20,
         "country": "CZE",
         "points": 50
     },
     {
-        "rank": 730,
+        "rank": 733,
         "player": "Chloe Noel",
         "age": 22,
         "country": "FRA",
         "points": 50
     },
     {
-        "rank": 731,
+        "rank": 734,
         "player": "Thara Gowda",
         "age": 17,
         "country": "USA",
         "points": 50
     },
     {
-        "rank": 732,
-        "player": "Rikke De Koning",
-        "age": 23,
-        "country": "NED",
-        "points": 50
+        "rank": 735,
+        "player": "Tina Smith",
+        "age": 24,
+        "country": "AUS",
+        "points": 49
     },
     {
-        "rank": 733,
+        "rank": 736,
         "player": "Nuria Parrizas Diaz",
         "age": 35,
         "country": "ESP",
         "points": 49
     },
     {
-        "rank": 734,
+        "rank": 737,
         "player": "Michaela Bayerlova",
         "age": 28,
         "country": "CZE",
         "points": 49
     },
     {
-        "rank": 735,
+        "rank": 738,
+        "player": "Rikke De Koning",
+        "age": 23,
+        "country": "NED",
+        "points": 49
+    },
+    {
+        "rank": 739,
+        "player": "Sara Victoria Balan",
+        "age": 17,
+        "country": "ROU",
+        "points": 49
+    },
+    {
+        "rank": 740,
         "player": "Chiara Fornasieri",
         "age": 23,
         "country": "ITA",
         "points": 49
     },
     {
-        "rank": 736,
+        "rank": 741,
         "player": "Juliana Giaccio",
         "age": 18,
         "country": "ESP",
         "points": 49
     },
     {
-        "rank": 737,
-        "player": "Sabine Rutlauka",
-        "age": 24,
-        "country": "LAT",
-        "points": 49
-    },
-    {
-        "rank": 738,
+        "rank": 742,
         "player": "Carol Zhao",
         "age": 31,
         "country": "CAN",
         "points": 48
     },
     {
-        "rank": 739,
+        "rank": 743,
         "player": "Berta Bonardi",
         "age": 31,
         "country": "ARG",
         "points": 48
     },
     {
-        "rank": 740,
+        "rank": 744,
         "player": "Alesia Breaz",
         "age": 19,
         "country": "ROU",
         "points": 48
     },
     {
-        "rank": 741,
+        "rank": 745,
         "player": "Alexandra Vagramov",
         "age": 25,
         "country": "CAN",
         "points": 48
     },
     {
-        "rank": 742,
+        "rank": 746,
+        "player": "Ashleigh Simes",
+        "age": 23,
+        "country": "AUS",
+        "points": 48
+    },
+    {
+        "rank": 747,
         "player": "Yujin Kim",
         "age": 21,
         "country": "KOR",
         "points": 48
     },
     {
-        "rank": 743,
+        "rank": 748,
         "player": "Zuzanna  Bednarz",
         "age": 21,
         "country": "POL",
         "points": 48
     },
     {
-        "rank": 744,
+        "rank": 749,
+        "player": "Amelie Justine Hejtmanek",
+        "age": 19,
+        "country": "CZE",
+        "points": 48
+    },
+    {
+        "rank": 750,
         "player": "Valeriia Artemeva",
         "age": 19,
         "country": "RUS",
         "points": 48
     },
     {
-        "rank": 745,
+        "rank": 751,
         "player": "Louisa Chirico",
         "age": 30,
         "country": "USA",
         "points": 47
     },
     {
-        "rank": 746,
+        "rank": 752,
         "player": "Mariia Tkacheva",
-        "age": 24,
+        "age": 25,
         "country": "RUS",
         "points": 47
     },
     {
-        "rank": 747,
+        "rank": 753,
         "player": "Darja Suvirdjonkova",
         "age": 21,
         "country": "SRB",
         "points": 47
     },
     {
-        "rank": 748,
-        "player": "Amelie Justine Hejtmanek",
-        "age": 19,
-        "country": "CZE",
-        "points": 47
-    },
-    {
-        "rank": 749,
-        "player": "Aishi Das",
-        "age": 18,
-        "country": "NZL",
+        "rank": 754,
+        "player": "Anastasia Bertacchi",
+        "age": 20,
+        "country": "ITA",
         "points": 46
     },
     {
-        "rank": 750,
+        "rank": 755,
         "player": "Amelia Paszun",
         "age": 19,
         "country": "POL",
         "points": 46
     },
     {
-        "rank": 751,
+        "rank": 756,
         "player": "Ekaterina Dotsenko",
         "age": 15,
         "country": "RUS",
         "points": 46
     },
     {
-        "rank": 752,
+        "rank": 757,
         "player": "Kate Fakih",
         "age": 20,
         "country": "USA",
         "points": 46
     },
     {
-        "rank": 753,
+        "rank": 758,
         "player": "Anastasia Lizunova",
         "age": 18,
         "country": "RUS",
         "points": 46
     },
     {
-        "rank": 754,
+        "rank": 759,
         "player": "Laia Petretic",
         "age": 22,
         "country": "FRA",
         "points": 46
     },
     {
-        "rank": 755,
+        "rank": 760,
         "player": "Nada Fouad",
         "age": 23,
         "country": "EGY",
         "points": 46
     },
     {
-        "rank": 756,
+        "rank": 761,
         "player": "Peangtarn Plipuech",
         "age": 34,
         "country": "THA",
         "points": 45
     },
     {
-        "rank": 757,
+        "rank": 762,
         "player": "Camila Romero",
         "age": 28,
         "country": "ECU",
         "points": 45
     },
     {
-        "rank": 758,
+        "rank": 763,
         "player": "Ekaterina Khayrutdinova",
         "age": 22,
         "country": "RUS",
         "points": 45
     },
     {
-        "rank": 759,
-        "player": "Anastasia Bertacchi",
-        "age": 19,
-        "country": "ITA",
-        "points": 44
-    },
-    {
-        "rank": 760,
+        "rank": 764,
         "player": "Ayumi Miyamoto",
-        "age": 25,
+        "age": 26,
         "country": "JPN",
         "points": 44
     },
     {
-        "rank": 761,
+        "rank": 765,
+        "player": "Mika Buchnik",
+        "age": 19,
+        "country": "ISR",
+        "points": 44
+    },
+    {
+        "rank": 766,
         "player": "Iva Marinkovic",
         "age": 18,
         "country": "SWE",
         "points": 44
     },
     {
-        "rank": 762,
+        "rank": 767,
         "player": "Francoise Abanda",
         "age": 29,
         "country": "CAN",
         "points": 44
     },
     {
-        "rank": 763,
+        "rank": 768,
         "player": "Ella Haavisto",
         "age": 24,
         "country": "FIN",
         "points": 44
     },
     {
-        "rank": 764,
+        "rank": 769,
         "player": "Ksenia Laskutova",
         "age": 30,
         "country": "RUS",
         "points": 44
     },
     {
-        "rank": 765,
+        "rank": 770,
         "player": "Isabella Barrera Aguirre",
         "age": 23,
         "country": "USA",
         "points": 44
     },
     {
-        "rank": 766,
-        "player": "Tina Smith",
-        "age": 24,
-        "country": "AUS",
+        "rank": 771,
+        "player": "Julia Garcia Ruiz",
+        "age": 23,
+        "country": "MEX",
         "points": 43
     },
     {
-        "rank": 767,
+        "rank": 772,
         "player": "Gaeul Jang",
         "age": 20,
         "country": "KOR",
         "points": 43
     },
     {
-        "rank": 768,
+        "rank": 773,
         "player": "Kristina Dmitruk",
         "age": 23,
         "country": "BLR",
         "points": 43
     },
     {
-        "rank": 769,
+        "rank": 774,
         "player": "Su Jeong Jang",
         "age": 31,
         "country": "KOR",
         "points": 43
     },
     {
-        "rank": 770,
-        "player": "Mika Buchnik",
-        "age": 19,
-        "country": "ISR",
+        "rank": 775,
+        "player": "Salma Djoubri",
+        "age": 24,
+        "country": "FRA",
         "points": 43
     },
     {
-        "rank": 771,
-        "player": "Sara Victoria Balan",
-        "age": 17,
-        "country": "ROU",
-        "points": 43
-    },
-    {
-        "rank": 772,
+        "rank": 776,
         "player": "Camilla Rosatello",
         "age": 31,
         "country": "ITA",
         "points": 42
     },
     {
-        "rank": 773,
+        "rank": 777,
+        "player": "Katy Dunne",
+        "age": 31,
+        "country": "GBR",
+        "points": 42
+    },
+    {
+        "rank": 778,
         "player": "Emma Si Yu Dong",
         "age": 19,
         "country": "CAN",
         "points": 42
     },
     {
-        "rank": 774,
-        "player": "Ema Burgic",
-        "age": 34,
-        "country": "BIH",
-        "points": 42
-    },
-    {
-        "rank": 775,
+        "rank": 779,
         "player": "Shruti Ahlawat",
         "age": 20,
         "country": "IND",
         "points": 42
     },
     {
-        "rank": 776,
-        "player": "Salma Djoubri",
-        "age": 23,
-        "country": "FRA",
-        "points": 42
-    },
-    {
-        "rank": 777,
+        "rank": 780,
         "player": "Salma Drugdova",
         "age": 22,
         "country": "SVK",
         "points": 42
     },
     {
-        "rank": 778,
+        "rank": 781,
         "player": "Anna Kmiecik",
         "age": 18,
         "country": "POL",
         "points": 42
     },
     {
-        "rank": 779,
+        "rank": 782,
         "player": "Madelief Hageman",
         "age": 23,
         "country": "NED",
         "points": 42
     },
     {
-        "rank": 780,
+        "rank": 783,
         "player": "Daphnee Mpetshi Perricard",
         "age": 18,
         "country": "FRA",
         "points": 41
     },
     {
-        "rank": 781,
+        "rank": 784,
         "player": "Allura Zamarripa",
         "age": 24,
         "country": "USA",
         "points": 41
     },
     {
-        "rank": 782,
-        "player": "Sarah Rokusek",
-        "age": 20,
-        "country": "AUS",
-        "points": 41
-    },
-    {
-        "rank": 783,
+        "rank": 785,
         "player": "Victoria Pohle",
         "age": 19,
         "country": "GER",
         "points": 41
     },
     {
-        "rank": 784,
+        "rank": 786,
         "player": "Sara Dols",
         "age": 21,
         "country": "ESP",
         "points": 41
     },
     {
-        "rank": 785,
-        "player": "Ulyana Hrabavets",
-        "age": 18,
-        "country": "BUL",
+        "rank": 787,
+        "player": "Lisa Claeys",
+        "age": 23,
+        "country": "BEL",
         "points": 41
     },
     {
-        "rank": 786,
+        "rank": 788,
         "player": "Rose Marie Nijkamp",
         "age": 20,
         "country": "NED",
         "points": 41
     },
     {
-        "rank": 787,
+        "rank": 789,
         "player": "Maria Oliver Sanchez",
         "age": 26,
         "country": "ESP",
         "points": 41
     },
     {
-        "rank": 788,
+        "rank": 790,
         "player": "Alice Gillan",
         "age": 28,
         "country": "GBR",
         "points": 41
     },
     {
-        "rank": 789,
-        "player": "Zoziya Kardava",
-        "age": 25,
-        "country": "GEO",
-        "points": 41
-    },
-    {
-        "rank": 790,
+        "rank": 791,
         "player": "Sachia Vickery",
         "age": 31,
         "country": "USA",
-        "points": 40
-    },
-    {
-        "rank": 791,
-        "player": "Isabella Marton",
-        "age": 18,
-        "country": "CAN",
         "points": 40
     },
     {
@@ -5545,380 +5545,380 @@
     },
     {
         "rank": 793,
-        "player": "Lisa Claeys",
-        "age": 23,
-        "country": "BEL",
+        "player": "Ulyana Hrabavets",
+        "age": 18,
+        "country": "BUL",
         "points": 40
     },
     {
         "rank": 794,
+        "player": "Haruna Arakawa",
+        "age": 27,
+        "country": "JPN",
+        "points": 40
+    },
+    {
+        "rank": 795,
+        "player": "Amy Stevens",
+        "age": 24,
+        "country": "AUS",
+        "points": 40
+    },
+    {
+        "rank": 796,
+        "player": "Zoziya Kardava",
+        "age": 25,
+        "country": "GEO",
+        "points": 40
+    },
+    {
+        "rank": 797,
         "player": "Anita Sahdiieva",
         "age": 22,
         "country": "UKR",
         "points": 40
     },
     {
-        "rank": 795,
+        "rank": 798,
         "player": "Stefania Bojica",
         "age": 21,
         "country": "ROU",
         "points": 40
     },
     {
-        "rank": 796,
+        "rank": 799,
+        "player": "Seo Yun Choi",
+        "age": 19,
+        "country": "KOR",
+        "points": 40
+    },
+    {
+        "rank": 800,
         "player": "Kristina Mladenovic",
         "age": 33,
         "country": "FRA",
         "points": 39
     },
     {
-        "rank": 797,
+        "rank": 801,
         "player": "Monique Barry",
         "age": 24,
         "country": "NZL",
         "points": 39
     },
     {
-        "rank": 798,
-        "player": "Ashleigh Simes",
-        "age": 23,
-        "country": "AUS",
-        "points": 39
-    },
-    {
-        "rank": 799,
+        "rank": 802,
         "player": "Lexington Reed",
         "age": 20,
         "country": "USA",
         "points": 39
     },
     {
-        "rank": 800,
+        "rank": 803,
         "player": "Sara Mikaca",
         "age": 23,
         "country": "BIH",
         "points": 39
     },
     {
-        "rank": 801,
-        "player": "Seo Yun Choi",
-        "age": 19,
-        "country": "KOR",
-        "points": 39
-    },
-    {
-        "rank": 802,
+        "rank": 804,
         "player": "Marie Weckerle",
         "age": 23,
         "country": "LUX",
         "points": 39
     },
     {
-        "rank": 803,
+        "rank": 805,
         "player": "Shiyu Ye",
         "age": 19,
         "country": "CHN",
         "points": 38
     },
     {
-        "rank": 804,
+        "rank": 806,
+        "player": "Isabella Marton",
+        "age": 18,
+        "country": "CAN",
+        "points": 38
+    },
+    {
+        "rank": 807,
         "player": "Gabriella Da Silva Fick",
         "age": 26,
         "country": "AUS",
         "points": 38
     },
     {
-        "rank": 805,
+        "rank": 808,
         "player": "Maria Fernanda Navarro Oliva",
         "age": 30,
         "country": "MEX",
         "points": 38
     },
     {
-        "rank": 806,
+        "rank": 809,
         "player": "Emily Seibold",
         "age": 26,
         "country": "GER",
         "points": 38
     },
     {
-        "rank": 807,
+        "rank": 810,
         "player": "Wozuko Mdlulwa",
         "age": 19,
         "country": "RSA",
         "points": 38
     },
     {
-        "rank": 808,
+        "rank": 811,
         "player": "Francesca Mattioli",
         "age": 20,
         "country": "ARG",
         "points": 38
     },
     {
-        "rank": 809,
+        "rank": 812,
+        "player": "Ana Zamburek",
+        "age": 23,
+        "country": "DOM",
+        "points": 38
+    },
+    {
+        "rank": 813,
         "player": "Maileen Nuudi",
         "age": 26,
         "country": "EST",
         "points": 38
     },
     {
-        "rank": 810,
+        "rank": 814,
         "player": "Daniela Vismane",
         "age": 26,
         "country": "LAT",
         "points": 38
     },
     {
-        "rank": 811,
-        "player": "Kamilla Bartone",
-        "age": 24,
-        "country": "BLR",
+        "rank": 815,
+        "player": "Anna Sedysheva",
+        "age": 21,
+        "country": "RUS",
         "points": 38
     },
     {
-        "rank": 812,
+        "rank": 816,
         "player": "Shrivalli Bhamidipaty",
         "age": 25,
         "country": "IND",
         "points": 37
     },
     {
-        "rank": 813,
+        "rank": 817,
         "player": "Ilary Pistola",
         "age": 18,
         "country": "ITA",
         "points": 37
     },
     {
-        "rank": 814,
+        "rank": 818,
         "player": "Yekaterina Dmitrichenko",
         "age": 25,
         "country": "KAZ",
         "points": 37
     },
     {
-        "rank": 815,
+        "rank": 819,
         "player": "Eszter Meri",
         "age": 24,
         "country": "SVK",
         "points": 37
     },
     {
-        "rank": 816,
+        "rank": 820,
         "player": "Selina Dal",
         "age": 25,
         "country": "GER",
         "points": 37
     },
     {
-        "rank": 817,
+        "rank": 821,
         "player": "Shannon Lam",
         "age": 18,
         "country": "USA",
         "points": 37
     },
     {
-        "rank": 818,
+        "rank": 822,
         "player": "Milana Zhabrailova",
         "age": 23,
         "country": "RUS",
         "points": 37
     },
     {
-        "rank": 819,
-        "player": "Aya El Sayed",
-        "age": 25,
-        "country": "EGY",
-        "points": 37
-    },
-    {
-        "rank": 820,
+        "rank": 823,
         "player": "Tamila Gadamauri",
         "age": 21,
         "country": "BEL",
         "points": 37
     },
     {
-        "rank": 821,
+        "rank": 824,
         "player": "Emma Slavikova",
         "age": 23,
         "country": "CZE",
         "points": 37
     },
     {
-        "rank": 822,
+        "rank": 825,
         "player": "Marine Szostak",
         "age": 24,
         "country": "FRA",
         "points": 37
     },
     {
-        "rank": 823,
+        "rank": 826,
         "player": "Abigail Rencheli",
         "age": 24,
         "country": "USA",
         "points": 36
     },
     {
-        "rank": 824,
+        "rank": 827,
+        "player": "Elyse Tse",
+        "age": 22,
+        "country": "NZL",
+        "points": 36
+    },
+    {
+        "rank": 828,
         "player": "Honoka Kobayashi",
         "age": 26,
         "country": "JPN",
         "points": 36
     },
     {
-        "rank": 825,
+        "rank": 829,
         "player": "Kali Supova",
         "age": 17,
         "country": "SVK",
         "points": 36
     },
     {
-        "rank": 826,
+        "rank": 830,
+        "player": "Aya El Sayed",
+        "age": 25,
+        "country": "EGY",
+        "points": 36
+    },
+    {
+        "rank": 831,
         "player": "Dabin Kim",
         "age": 29,
         "country": "KOR",
         "points": 36
     },
     {
-        "rank": 827,
-        "player": "Haruna Arakawa",
-        "age": 27,
-        "country": "JPN",
-        "points": 36
-    },
-    {
-        "rank": 828,
+        "rank": 832,
         "player": "Klara Veldman",
         "age": 23,
         "country": "NED",
         "points": 36
     },
     {
-        "rank": 829,
+        "rank": 833,
         "player": "Kurea Hayasaka",
         "age": 18,
         "country": "JPN",
         "points": 36
     },
     {
-        "rank": 830,
-        "player": "Amy Stevens",
-        "age": 24,
-        "country": "AUS",
-        "points": 36
-    },
-    {
-        "rank": 831,
+        "rank": 834,
         "player": "Misa Malkin",
         "age": 23,
         "country": "USA",
         "points": 36
     },
     {
-        "rank": 832,
+        "rank": 835,
         "player": "Astrid Brune Olsen",
         "age": 27,
         "country": "NOR",
         "points": 36
     },
     {
-        "rank": 833,
-        "player": "Julia Garcia Ruiz",
-        "age": 23,
-        "country": "MEX",
+        "rank": 836,
+        "player": "Ying Zhang",
+        "age": 30,
+        "country": "CHN",
         "points": 35
     },
     {
-        "rank": 834,
+        "rank": 837,
+        "player": "Sarah Rokusek",
+        "age": 20,
+        "country": "AUS",
+        "points": 35
+    },
+    {
+        "rank": 838,
         "player": "Marilouise Van Zyl",
         "age": 20,
         "country": "RSA",
         "points": 35
     },
     {
-        "rank": 835,
+        "rank": 839,
         "player": "Yuhan Liu",
         "age": 23,
         "country": "CHN",
         "points": 35
     },
     {
-        "rank": 836,
-        "player": "Polina Kuharenko",
-        "age": 18,
-        "country": "BLR",
-        "points": 35
-    },
-    {
-        "rank": 837,
-        "player": "Lavinia Luciano",
-        "age": 19,
-        "country": "ITA",
-        "points": 35
-    },
-    {
-        "rank": 838,
+        "rank": 840,
         "player": "Monika  Ekstrand",
         "age": 19,
         "country": "USA",
         "points": 34
     },
     {
-        "rank": 839,
-        "player": "Ying Zhang",
-        "age": 30,
-        "country": "CHN",
-        "points": 34
-    },
-    {
-        "rank": 840,
+        "rank": 841,
         "player": "Sara Daavettila",
-        "age": 28,
+        "age": 29,
         "country": "USA",
         "points": 34
     },
     {
-        "rank": 841,
+        "rank": 842,
         "player": "Ru Xi Wu",
         "age": 18,
         "country": "CHN",
         "points": 34
     },
     {
-        "rank": 842,
+        "rank": 843,
         "player": "Jahnie Van Zyl",
         "age": 17,
         "country": "RSA",
         "points": 34
     },
     {
-        "rank": 843,
+        "rank": 844,
         "player": "Aurora Corvi",
         "age": 20,
         "country": "ITA",
         "points": 34
     },
     {
-        "rank": 844,
+        "rank": 845,
         "player": "Valeriia Iushchenko",
         "age": 27,
         "country": "RUS",
         "points": 34
     },
     {
-        "rank": 845,
+        "rank": 846,
         "player": "Salma Ewing",
         "age": 26,
         "country": "USA",
-        "points": 34
-    },
-    {
-        "rank": 846,
-        "player": "Thaisa Grana Pedretti",
-        "age": 27,
-        "country": "BRA",
         "points": 34
     },
     {
@@ -5944,135 +5944,135 @@
     },
     {
         "rank": 850,
+        "player": "Sera Nishimoto",
+        "age": 25,
+        "country": "JPN",
+        "points": 34
+    },
+    {
+        "rank": 851,
+        "player": "Luisa Meyer Auf Der Heide",
+        "age": 24,
+        "country": "GER",
+        "points": 34
+    },
+    {
+        "rank": 852,
+        "player": "Kamilla Bartone",
+        "age": 24,
+        "country": "BLR",
+        "points": 34
+    },
+    {
+        "rank": 853,
+        "player": "Lavinia Luciano",
+        "age": 19,
+        "country": "ITA",
+        "points": 34
+    },
+    {
+        "rank": 854,
         "player": "Destanee Aiava",
         "age": 26,
         "country": "NZL",
         "points": 33
     },
     {
-        "rank": 851,
+        "rank": 855,
         "player": "Madhurima Sawant",
         "age": 21,
         "country": "IND",
         "points": 33
     },
     {
-        "rank": 852,
+        "rank": 856,
         "player": "Elsa Bonelli",
         "age": 17,
         "country": "SUI",
         "points": 33
     },
     {
-        "rank": 853,
+        "rank": 857,
         "player": "Olivia Lincer",
-        "age": 21,
+        "age": 22,
         "country": "USA",
         "points": 33
     },
     {
-        "rank": 854,
-        "player": "Elyse Tse",
-        "age": 22,
-        "country": "NZL",
-        "points": 33
-    },
-    {
-        "rank": 855,
+        "rank": 858,
         "player": "Piper Charney",
         "age": 21,
         "country": "USA",
         "points": 33
     },
     {
-        "rank": 856,
+        "rank": 859,
         "player": "Emery Combs",
         "age": 15,
         "country": "USA",
         "points": 33
     },
     {
-        "rank": 857,
+        "rank": 860,
         "player": "Noelia Zeballos",
         "age": 32,
         "country": "BOL",
         "points": 33
     },
     {
-        "rank": 858,
+        "rank": 861,
         "player": "Riko Kikawada",
         "age": 20,
         "country": "JPN",
         "points": 33
     },
     {
-        "rank": 859,
+        "rank": 862,
         "player": "Laura Svatikova",
         "age": 32,
         "country": "SVK",
         "points": 33
     },
     {
-        "rank": 860,
-        "player": "Sera Nishimoto",
-        "age": 25,
-        "country": "JPN",
-        "points": 33
-    },
-    {
-        "rank": 861,
+        "rank": 863,
         "player": "Elena Jamshidi",
         "age": 25,
         "country": "DEN",
         "points": 33
     },
     {
-        "rank": 862,
+        "rank": 864,
         "player": "Sophia Biolay",
         "age": 25,
         "country": "FRA",
         "points": 33
     },
     {
-        "rank": 863,
-        "player": "Anna Sedysheva",
-        "age": 21,
-        "country": "RUS",
-        "points": 33
-    },
-    {
-        "rank": 864,
+        "rank": 865,
         "player": "Adriana Reami",
         "age": 29,
         "country": "USA",
         "points": 32
     },
     {
-        "rank": 865,
+        "rank": 866,
         "player": "Victoria Brand",
         "age": 16,
         "country": "GER",
         "points": 32
     },
     {
-        "rank": 866,
+        "rank": 867,
         "player": "Ranah Stoiber",
         "age": 21,
         "country": "GBR",
         "points": 32
     },
     {
-        "rank": 867,
+        "rank": 868,
         "player": "Aspen Schuman",
         "age": 19,
         "country": "USA",
-        "points": 32
-    },
-    {
-        "rank": 868,
-        "player": "Ana Zamburek",
-        "age": 23,
-        "country": "DOM",
         "points": 32
     },
     {
@@ -6098,905 +6098,905 @@
     },
     {
         "rank": 872,
-        "player": "Luisa Meyer Auf Der Heide",
-        "age": 24,
-        "country": "GER",
-        "points": 32
-    },
-    {
-        "rank": 873,
         "player": "Anna Frey",
         "age": 19,
         "country": "USA",
         "points": 31
     },
     {
-        "rank": 874,
+        "rank": 873,
         "player": "Ivana Sebestova",
         "age": 25,
         "country": "CZE",
         "points": 31
     },
     {
-        "rank": 875,
+        "rank": 874,
         "player": "Mia Slama",
         "age": 20,
         "country": "USA",
         "points": 31
     },
     {
-        "rank": 876,
-        "player": "Nanari Katsumi",
-        "age": 23,
-        "country": "JPN",
+        "rank": 875,
+        "player": "Polina Kuharenko",
+        "age": 18,
+        "country": "BLR",
         "points": 31
     },
     {
-        "rank": 877,
+        "rank": 876,
         "player": "Jaeda Daniel",
         "age": 27,
         "country": "USA",
         "points": 30
     },
     {
-        "rank": 878,
+        "rank": 877,
         "player": "Dasha Plekhanova",
         "age": 22,
         "country": "CAN",
         "points": 30
     },
     {
-        "rank": 879,
+        "rank": 878,
         "player": "Urszula Radwanska",
         "age": 36,
         "country": "POL",
         "points": 30
     },
     {
-        "rank": 880,
+        "rank": 879,
         "player": "Sonal Patil",
         "age": 21,
         "country": "IND",
         "points": 30
     },
     {
-        "rank": 881,
+        "rank": 880,
         "player": "Eva Marie Desvignes",
         "age": 18,
         "country": "SGP",
         "points": 30
     },
     {
-        "rank": 882,
+        "rank": 881,
         "player": "Valentina Losciale",
         "age": 29,
         "country": "ITA",
         "points": 30
     },
     {
+        "rank": 882,
+        "player": "Aya El Aouni",
+        "age": 21,
+        "country": "MAR",
+        "points": 30
+    },
+    {
         "rank": 883,
+        "player": "Leticia Garcia Vidal",
+        "age": 29,
+        "country": "BRA",
+        "points": 30
+    },
+    {
+        "rank": 884,
         "player": "Aliz\u00e9 Lim",
         "age": 36,
         "country": "FRA",
         "points": 30
     },
     {
-        "rank": 884,
+        "rank": 885,
         "player": "Clarissa Blomqvist",
         "age": 22,
         "country": "FIN",
         "points": 30
     },
     {
-        "rank": 885,
+        "rank": 886,
+        "player": "Irina Fetecau",
+        "age": 30,
+        "country": "ROU",
+        "points": 29
+    },
+    {
+        "rank": 887,
         "player": "Cristina Diaz Adrover",
         "age": 21,
         "country": "ESP",
         "points": 29
     },
     {
-        "rank": 886,
+        "rank": 888,
         "player": "Brooke Black",
         "age": 19,
         "country": "GBR",
         "points": 29
     },
     {
-        "rank": 887,
+        "rank": 889,
         "player": "Meiling Wang",
         "age": 26,
         "country": "CHN",
         "points": 29
     },
     {
-        "rank": 888,
+        "rank": 890,
         "player": "Maria Toma",
         "age": 27,
         "country": "ROU",
         "points": 29
     },
     {
-        "rank": 889,
+        "rank": 891,
         "player": "Chukwumelije Clarke",
         "age": 17,
         "country": "USA",
         "points": 29
     },
     {
-        "rank": 890,
+        "rank": 892,
         "player": "Jana Bojovic",
         "age": 27,
         "country": "SRB",
         "points": 29
     },
     {
-        "rank": 891,
+        "rank": 893,
         "player": "Karla Bartel",
         "age": 19,
         "country": "GER",
         "points": 29
     },
     {
-        "rank": 892,
+        "rank": 894,
         "player": "Kateryna Diatlova",
         "age": 25,
         "country": "UKR",
         "points": 29
     },
     {
-        "rank": 893,
+        "rank": 895,
+        "player": "Nanari Katsumi",
+        "age": 23,
+        "country": "JPN",
+        "points": 29
+    },
+    {
+        "rank": 896,
         "player": "Nika Radisic",
         "age": 26,
         "country": "SLO",
         "points": 28
     },
     {
-        "rank": 894,
-        "player": "Irina Fetecau",
-        "age": 30,
-        "country": "ROU",
-        "points": 28
-    },
-    {
-        "rank": 895,
+        "rank": 897,
         "player": "Laura Bohner",
         "age": 25,
         "country": "GER",
         "points": 28
     },
     {
-        "rank": 896,
+        "rank": 898,
+        "player": "Annabelle Xu",
+        "age": 22,
+        "country": "CAN",
+        "points": 28
+    },
+    {
+        "rank": 899,
         "player": "Daria Lopatetska",
         "age": 23,
         "country": "UKR",
         "points": 28
     },
     {
-        "rank": 897,
+        "rank": 900,
         "player": "Mariia Makarova",
         "age": 16,
         "country": "RUS",
         "points": 28
     },
     {
-        "rank": 898,
+        "rank": 901,
         "player": "Lavinia Tanasie",
         "age": 23,
         "country": "ROU",
         "points": 28
     },
     {
-        "rank": 899,
+        "rank": 902,
         "player": "Emily Sartz-Lunde",
         "age": 20,
         "country": "NOR",
         "points": 28
     },
     {
-        "rank": 900,
+        "rank": 903,
         "player": "Antonina Sushkova",
         "age": 18,
         "country": "UKR",
         "points": 28
     },
     {
-        "rank": 901,
+        "rank": 904,
         "player": "Emma Ottavia Ghirardato",
         "age": 21,
         "country": "ITA",
         "points": 28
     },
     {
-        "rank": 902,
+        "rank": 905,
         "player": "Anastasiya Kuparev",
         "age": 25,
         "country": "GER",
         "points": 28
     },
     {
-        "rank": 903,
+        "rank": 906,
         "player": "Lauryn John-Baptiste",
         "age": 27,
         "country": "GBR",
         "points": 28
     },
     {
-        "rank": 904,
+        "rank": 907,
         "player": "Anna Shkutova",
         "age": 19,
         "country": "RUS",
         "points": 28
     },
     {
-        "rank": 905,
+        "rank": 908,
         "player": "Katarina Jokic",
         "age": 28,
         "country": "SRB",
         "points": 27
     },
     {
-        "rank": 906,
+        "rank": 909,
         "player": "Luca Udvardy",
         "age": 21,
         "country": "HUN",
         "points": 27
     },
     {
-        "rank": 907,
+        "rank": 910,
         "player": "Veronika Miroshnichenko",
         "age": 29,
         "country": "RUS",
         "points": 27
     },
     {
-        "rank": 908,
+        "rank": 911,
         "player": "Emma Jackson",
         "age": 24,
         "country": "USA",
         "points": 27
     },
     {
-        "rank": 909,
+        "rank": 912,
         "player": "Oriana Gniewkowska",
         "age": 20,
         "country": "POL",
         "points": 27
     },
     {
-        "rank": 910,
+        "rank": 913,
         "player": "Sophie Luescher",
         "age": 24,
         "country": "SUI",
         "points": 27
     },
     {
-        "rank": 911,
-        "player": "Leticia Garcia Vidal",
-        "age": 29,
-        "country": "BRA",
-        "points": 27
-    },
-    {
-        "rank": 912,
+        "rank": 914,
         "player": "Ava Markham",
         "age": 26,
         "country": "USA",
         "points": 27
     },
     {
-        "rank": 913,
+        "rank": 915,
+        "player": "Heerae  Im",
+        "age": 22,
+        "country": "KOR",
+        "points": 27
+    },
+    {
+        "rank": 916,
+        "player": "Natsuho Arakawa",
+        "age": 29,
+        "country": "JPN",
+        "points": 27
+    },
+    {
+        "rank": 917,
         "player": "Romane  Longueville",
         "age": 21,
         "country": "BEL",
         "points": 27
     },
     {
-        "rank": 914,
+        "rank": 918,
         "player": "Kailey Evans",
         "age": 23,
         "country": "USA",
         "points": 27
     },
     {
-        "rank": 915,
+        "rank": 919,
         "player": "Gala Ivanovic",
         "age": 18,
         "country": "SRB",
         "points": 27
     },
     {
-        "rank": 916,
+        "rank": 920,
         "player": "Patricia Goina",
         "age": 21,
         "country": "ROU",
         "points": 27
     },
     {
-        "rank": 917,
+        "rank": 921,
         "player": "Arina Rodionova",
         "age": 37,
         "country": "AUS",
         "points": 26
     },
     {
-        "rank": 918,
+        "rank": 922,
         "player": "Yiming Dang",
         "age": 22,
         "country": "CHN",
         "points": 26
     },
     {
-        "rank": 919,
+        "rank": 923,
         "player": "Gabriela Lee",
         "age": 31,
         "country": "ROU",
         "points": 26
     },
     {
-        "rank": 920,
+        "rank": 924,
+        "player": "Gabriella Price",
+        "age": 23,
+        "country": "USA",
+        "points": 26
+    },
+    {
+        "rank": 925,
         "player": "Anastasia Abbagnato",
         "age": 23,
         "country": "ITA",
         "points": 26
     },
     {
-        "rank": 921,
+        "rank": 926,
         "player": "Victoria Luiza Barros",
-        "age": 16,
+        "age": 17,
         "country": "BRA",
         "points": 26
     },
     {
-        "rank": 922,
+        "rank": 927,
         "player": "Maria Jose Sanchez Uribe",
         "age": 18,
         "country": "COL",
         "points": 26
     },
     {
-        "rank": 923,
+        "rank": 928,
         "player": "Ashton Bowers",
         "age": 21,
         "country": "USA",
         "points": 26
     },
     {
-        "rank": 924,
+        "rank": 929,
         "player": "Alyssa Ahn",
         "age": 19,
         "country": "USA",
         "points": 26
     },
     {
-        "rank": 925,
+        "rank": 930,
         "player": "Alexandra Malova",
         "age": 18,
         "country": "RUS",
         "points": 26
     },
     {
-        "rank": 926,
+        "rank": 931,
         "player": "Lya Isabel Fernandez Olivares",
         "age": 19,
         "country": "MEX",
         "points": 26
     },
     {
-        "rank": 927,
+        "rank": 932,
         "player": "Ava Hrastar",
         "age": 24,
         "country": "USA",
         "points": 26
     },
     {
-        "rank": 928,
-        "player": "Natsuho Arakawa",
-        "age": 29,
-        "country": "JPN",
-        "points": 26
-    },
-    {
-        "rank": 929,
+        "rank": 933,
         "player": "Marie Villet",
         "age": 30,
         "country": "FRA",
         "points": 26
     },
     {
-        "rank": 930,
+        "rank": 934,
         "player": "Beatris Spasova",
         "age": 24,
         "country": "BUL",
         "points": 26
     },
     {
-        "rank": 931,
+        "rank": 935,
         "player": "Sevil Yuldasheva",
         "age": 24,
         "country": "UZB",
         "points": 26
     },
     {
-        "rank": 932,
+        "rank": 936,
         "player": "Aysegul Mert",
         "age": 22,
         "country": "TUR",
         "points": 25
     },
     {
-        "rank": 933,
+        "rank": 937,
         "player": "Doga Turkmen",
         "age": 24,
         "country": "TUR",
         "points": 25
     },
     {
-        "rank": 934,
-        "player": "Annabelle Xu",
-        "age": 22,
-        "country": "CAN",
+        "rank": 938,
+        "player": "Diae El Jardi",
+        "age": 26,
+        "country": "MAR",
         "points": 25
     },
     {
-        "rank": 935,
+        "rank": 939,
+        "player": "Violet Apisah",
+        "age": 26,
+        "country": "PNG",
+        "points": 25
+    },
+    {
+        "rank": 940,
         "player": "Funa Kozaki",
         "age": 25,
         "country": "JPN",
         "points": 25
     },
     {
-        "rank": 936,
+        "rank": 941,
         "player": "Charlotte Van Zonneveld",
         "age": 22,
         "country": "NED",
         "points": 25
     },
     {
-        "rank": 937,
+        "rank": 942,
         "player": "Melinda Biro",
         "age": 19,
         "country": "HUN",
         "points": 25
     },
     {
-        "rank": 938,
+        "rank": 943,
         "player": "Petra Konjikusic",
         "age": 19,
         "country": "SRB",
         "points": 25
     },
     {
-        "rank": 939,
+        "rank": 944,
         "player": "Tina Manescu",
         "age": 16,
         "country": "GER",
         "points": 25
     },
     {
-        "rank": 940,
+        "rank": 945,
         "player": "Jaedan Brown",
         "age": 24,
         "country": "USA",
         "points": 25
     },
     {
-        "rank": 941,
+        "rank": 946,
         "player": "Julia Stamatova",
         "age": 33,
         "country": "BUL",
         "points": 25
     },
     {
-        "rank": 942,
+        "rank": 947,
         "player": "Jensi Dipakbhai Kanabar",
         "age": 15,
         "country": "IND",
         "points": 24
     },
     {
-        "rank": 943,
-        "player": "Diae El Jardi",
-        "age": 26,
-        "country": "MAR",
-        "points": 24
-    },
-    {
-        "rank": 944,
+        "rank": 948,
         "player": "Jana Kolodynska",
         "age": 23,
         "country": "BLR",
         "points": 24
     },
     {
-        "rank": 945,
+        "rank": 949,
         "player": "Karine Sarkisova",
         "age": 28,
         "country": "RUS",
         "points": 24
     },
     {
-        "rank": 946,
+        "rank": 950,
         "player": "Agustina Chlpac",
         "age": 29,
         "country": "ARG",
         "points": 24
     },
     {
-        "rank": 947,
+        "rank": 951,
         "player": "Himari Sato",
         "age": 24,
         "country": "JPN",
         "points": 24
     },
     {
-        "rank": 948,
+        "rank": 952,
         "player": "Agnese Gentili",
         "age": 19,
         "country": "ITA",
         "points": 24
     },
     {
-        "rank": 949,
+        "rank": 953,
         "player": "Lorena Schaedel",
         "age": 25,
         "country": "GER",
         "points": 24
     },
     {
-        "rank": 950,
+        "rank": 954,
         "player": "Laetitia Pulchartova",
         "age": 25,
         "country": "CZE",
         "points": 24
     },
     {
-        "rank": 951,
+        "rank": 955,
         "player": "Ustiniya Lekomtseva",
         "age": 20,
         "country": "RUS",
         "points": 24
     },
     {
-        "rank": 952,
+        "rank": 956,
         "player": "Midori Castillo Meza",
         "age": 23,
         "country": "MEX",
         "points": 24
     },
     {
-        "rank": 953,
+        "rank": 957,
         "player": "Coco Bosman",
         "age": 23,
         "country": "NED",
         "points": 24
     },
     {
-        "rank": 954,
+        "rank": 958,
         "player": "Paola Lopez",
         "age": 20,
         "country": "USA",
         "points": 24
     },
     {
-        "rank": 955,
+        "rank": 959,
         "player": "Kennedy Drenser-Hagmann",
         "age": 17,
         "country": "USA",
         "points": 23
     },
     {
-        "rank": 956,
+        "rank": 960,
         "player": "Yuliana Lizarazo",
         "age": 33,
         "country": "COL",
         "points": 23
     },
     {
-        "rank": 957,
+        "rank": 961,
         "player": "Marcelina Podlinska",
         "age": 27,
         "country": "POL",
         "points": 23
     },
     {
-        "rank": 958,
+        "rank": 962,
         "player": "Selina Atay",
         "age": 25,
         "country": "TUR",
         "points": 23
     },
     {
-        "rank": 959,
+        "rank": 963,
+        "player": "Pietra Rivoli",
+        "age": 18,
+        "country": "BRA",
+        "points": 23
+    },
+    {
+        "rank": 964,
         "player": "Ingrid Millan",
         "age": 25,
         "country": "MEX",
         "points": 23
     },
     {
-        "rank": 960,
+        "rank": 965,
         "player": "Nina Sozaonova",
         "age": 19,
         "country": "RUS",
         "points": 23
     },
     {
-        "rank": 961,
+        "rank": 966,
+        "player": "Katarina Kujovic",
+        "age": 19,
+        "country": "BEL",
+        "points": 23
+    },
+    {
+        "rank": 967,
+        "player": "Remika Ohashi",
+        "age": 23,
+        "country": "JPN",
+        "points": 23
+    },
+    {
+        "rank": 968,
+        "player": "Yanan Hou",
+        "age": 21,
+        "country": "CHN",
+        "points": 23
+    },
+    {
+        "rank": 969,
         "player": "Marie Mattel",
         "age": 26,
         "country": "FRA",
         "points": 23
     },
     {
-        "rank": 962,
+        "rank": 970,
         "player": "Viktoria Veleva",
         "age": 22,
         "country": "BUL",
         "points": 23
     },
     {
-        "rank": 963,
+        "rank": 971,
         "player": "Maria Torres Murcia",
         "age": 24,
         "country": "COL",
         "points": 22
     },
     {
-        "rank": 964,
+        "rank": 972,
+        "player": "Sol Ailin Larraya Guidi",
+        "age": 18,
+        "country": "ARG",
+        "points": 22
+    },
+    {
+        "rank": 973,
         "player": "Carmen Lopez Martinez",
         "age": 21,
         "country": "ESP",
         "points": 22
     },
     {
-        "rank": 965,
+        "rank": 974,
+        "player": "Tori Russell",
+        "age": 16,
+        "country": "AUS",
+        "points": 22
+    },
+    {
+        "rank": 975,
         "player": "Eleonora Alvisi",
         "age": 23,
         "country": "ITA",
         "points": 22
     },
     {
-        "rank": 966,
+        "rank": 976,
         "player": "Ava Beck",
         "age": 18,
         "country": "AUS",
         "points": 22
     },
     {
-        "rank": 967,
+        "rank": 977,
         "player": "Clemence Mercier",
         "age": 18,
         "country": "CAN",
         "points": 22
     },
     {
-        "rank": 968,
+        "rank": 978,
         "player": "Christasha Mcneil",
         "age": 20,
         "country": "USA",
         "points": 22
     },
     {
-        "rank": 969,
+        "rank": 979,
         "player": "Isabella Kruger",
         "age": 21,
         "country": "RSA",
         "points": 22
     },
     {
-        "rank": 970,
-        "player": "Heerae  Im",
-        "age": 22,
-        "country": "KOR",
+        "rank": 980,
+        "player": "Victoria Mulville",
+        "age": 25,
+        "country": "USA",
         "points": 22
     },
     {
-        "rank": 971,
-        "player": "Katarina Kujovic",
-        "age": 19,
-        "country": "BEL",
-        "points": 22
-    },
-    {
-        "rank": 972,
+        "rank": 981,
         "player": "Lilian Poling",
         "age": 28,
         "country": "USA",
         "points": 22
     },
     {
-        "rank": 973,
+        "rank": 982,
+        "player": "Fang An Lin",
+        "age": 21,
+        "country": "TPE",
+        "points": 22
+    },
+    {
+        "rank": 983,
         "player": "Ellie Schoppe",
         "age": 25,
         "country": "USA",
         "points": 21
     },
     {
-        "rank": 974,
-        "player": "Gabriella Price",
-        "age": 23,
-        "country": "USA",
-        "points": 21
-    },
-    {
-        "rank": 975,
+        "rank": 984,
         "player": "Laquisa Khan",
         "age": 24,
         "country": "AUS",
         "points": 21
     },
     {
-        "rank": 976,
+        "rank": 985,
         "player": "Carla Giambelli",
         "age": 18,
         "country": "ITA",
         "points": 21
     },
     {
-        "rank": 977,
+        "rank": 986,
         "player": "Polina Skliar",
         "age": 16,
         "country": "UKR",
         "points": 21
     },
     {
-        "rank": 978,
+        "rank": 987,
         "player": "Katja Wiersholm",
         "age": 22,
         "country": "NOR",
         "points": 21
     },
     {
-        "rank": 979,
+        "rank": 988,
         "player": "Luciana Perry",
         "age": 22,
         "country": "USA",
         "points": 21
     },
     {
-        "rank": 980,
+        "rank": 989,
         "player": "Nao Nishino",
         "age": 21,
         "country": "JPN",
         "points": 21
     },
     {
-        "rank": 981,
+        "rank": 990,
         "player": "Isabel Skoog",
         "age": 18,
         "country": "SWE",
         "points": 21
     },
     {
-        "rank": 982,
+        "rank": 991,
         "player": "Paula Ormaechea",
         "age": 34,
         "country": "ARG",
         "points": 21
     },
     {
-        "rank": 983,
+        "rank": 992,
         "player": "Ayline Samardzic",
         "age": 24,
         "country": "BIH",
         "points": 21
     },
     {
-        "rank": 984,
+        "rank": 993,
         "player": "Sara Milanese",
         "age": 22,
         "country": "ITA",
         "points": 21
     },
     {
-        "rank": 985,
-        "player": "Remika Ohashi",
-        "age": 23,
-        "country": "JPN",
+        "rank": 994,
+        "player": "Ava Catanzarite",
+        "age": 24,
+        "country": "USA",
         "points": 21
     },
     {
-        "rank": 986,
-        "player": "Yanan Hou",
-        "age": 21,
-        "country": "CHN",
+        "rank": 995,
+        "player": "Eva Lopez",
+        "age": 18,
+        "country": "AUS",
         "points": 21
     },
     {
-        "rank": 987,
+        "rank": 996,
         "player": "Lorena Solar Donoso",
         "age": 19,
         "country": "ESP",
         "points": 21
     },
     {
-        "rank": 988,
+        "rank": 997,
         "player": "Sofia Meabe",
         "age": 18,
         "country": "ARG",
         "points": 21
     },
     {
-        "rank": 989,
+        "rank": 998,
         "player": "Aliesia Reva",
         "age": 20,
         "country": "UKR",
         "points": 21
     },
     {
-        "rank": 990,
+        "rank": 999,
         "player": "Simona Ogescu",
         "age": 24,
         "country": "ROU",
         "points": 21
     },
     {
-        "rank": 991,
-        "player": "Silvia Ambrosio",
-        "age": 29,
-        "country": "ITA",
-        "points": 20
-    },
-    {
-        "rank": 992,
-        "player": "Yihan Qu",
-        "age": 17,
-        "country": "CHN",
-        "points": 20
-    },
-    {
-        "rank": 993,
-        "player": "Mia Kupres",
-        "age": 22,
-        "country": "CAN",
-        "points": 20
-    },
-    {
-        "rank": 994,
-        "player": "Violet Apisah",
-        "age": 26,
-        "country": "PNG",
-        "points": 20
-    },
-    {
-        "rank": 995,
-        "player": "Aya El Aouni",
-        "age": 21,
-        "country": "MAR",
-        "points": 20
-    },
-    {
-        "rank": 996,
-        "player": "Jessica Bertoldo",
-        "age": 34,
-        "country": "ITA",
-        "points": 20
-    },
-    {
-        "rank": 997,
-        "player": "Didi Bredberg Canizares",
-        "age": 22,
-        "country": "ESP",
-        "points": 20
-    },
-    {
-        "rank": 998,
-        "player": "Francesca Parcelli",
-        "age": 17,
-        "country": "GER",
-        "points": 20
-    },
-    {
-        "rank": 999,
-        "player": "Ava Catanzarite",
-        "age": 24,
-        "country": "USA",
-        "points": 20
-    },
-    {
         "rank": 1000,
-        "player": "Johanna Silva",
-        "age": 29,
-        "country": "GER",
-        "points": 20
+        "player": "Amanda Nava Elkin",
+        "age": 28,
+        "country": "MEX",
+        "points": 21
     }
 ]
