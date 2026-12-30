@@ -1,5 +1,12 @@
-function goToSecondPage() {
-    const isMobile = window.innerWidth < 399;
+// Jump past the scroll story to a later page
+function goToPage(targetId) {
+    const target = document.getElementById(targetId);
+
+    if (window.innerWidth < 399) {
+        // Just scroll smoothly on mobile
+        target.scrollIntoView({ behavior: 'smooth' });
+        return;
+    }
 
     const elementsToHide = [
         'introduction-page',
@@ -9,82 +16,29 @@ function goToSecondPage() {
         'chart',
         'second-introduction',
         'comparison-chart'
-    ];
+    ].map(id => document.getElementById(id)).filter(Boolean);
 
-    const target = document.getElementById('second-page');
+    // Hide the story, scroll, then show it again
+    elementsToHide.forEach(el => el.style.display = 'none');
+    target.scrollIntoView({ behavior: 'smooth' });
 
-    if (isMobile) {
-        // Just scroll smoothly on mobile
-        target.scrollIntoView({ behavior: 'smooth' });
-    } else {
-        // Hide elements, scroll, then show them again
-        elementsToHide.forEach(id => {
-            const el = document.getElementById(id);
-            if (el) el.style.display = 'none';
-        });
+    setTimeout(() => {
+        // Restore and re-anchor in the same frame, so the shifted layout is never painted
+        elementsToHide.forEach(el => el.style.display = '');
+        target.scrollIntoView({ behavior: 'instant' });
+    }, 1000);
+}
 
-        target.scrollIntoView({ behavior: 'smooth' });
-
-        setTimeout(() => {
-            elementsToHide.forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.style.display = '';
-            });
-            // GSAP's pin spacers come back when elements are restored, shifting the page layout.
-            // Wait one frame for GSAP to refresh, then re-anchor to the target.
-            requestAnimationFrame(() => {
-                if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.refresh();
-                requestAnimationFrame(() => {
-                    target.scrollIntoView({ behavior: 'instant' });
-                });
-            });
-        }, 1000);
-    }
+function goToSecondPage() {
+    goToPage('second-page');
 }
 
 function goToFourthPage() {
-    const isMobile = window.innerWidth < 399;
-
-    const elementsToHide = [
-        'introduction-page',
-        'chart-introduction',
-        'buttons-container',
-        'chart-header',
-        'chart',
-        'second-introduction',
-        'comparison-chart'
-    ];
-
-    const target = document.getElementById('fourth-page');
-
-    if (isMobile) {
-        // Just scroll smoothly on mobile
-        target.scrollIntoView({ behavior: 'smooth' });
-    } else {
-        // Hide elements, scroll, then show them again
-        elementsToHide.forEach(id => {
-            const el = document.getElementById(id);
-            if (el) el.style.display = 'none';
-        });
-
-        target.scrollIntoView({ behavior: 'smooth' });
-
-        setTimeout(() => {
-            elementsToHide.forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.style.display = '';
-            });
-            requestAnimationFrame(() => {
-                if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.refresh();
-                requestAnimationFrame(() => {
-                    target.scrollIntoView({ behavior: 'instant' });
-                });
-            });
-        }, 1000);
-    }
+    goToPage('fourth-page');
 }
 
 
+let totalMoney = 0;
 let totalSinglesPoints = 0;
 let totalDoublesPoints = 0;
 
@@ -254,8 +208,6 @@ function getDataFromCSV(gender, tournamentLevel, competitionType, round) {
     return null; // No matching data found
 }
 
-
-let totalMoney = 0;
 
 function updateReceipt(data) {
     if (data) {
@@ -686,206 +638,107 @@ infoButton.addEventListener('mouseleave', () => {
 });
 
 
-// FIRST SCROLL SLIDER
-document.addEventListener('DOMContentLoaded', function() {
-    // Verify GSAP is loaded
-    if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
-        console.error('GSAP or ScrollTrigger not loaded!');
+// HORIZONTAL SCROLL SLIDERS
+// CSS `position: sticky` holds each carousel on screen, and the height of its scroll container
+// sets how long it stays there. GSAP only moves the cards sideways, so a carousel can
+// never leave its own section or cover the ones next to it.
+function createScrollCarousel(containerSelector, trackSelector, cardSelector) {
+    const container = document.querySelector(containerSelector);
+    const track = container && container.querySelector(trackSelector);
+    const cards = track ? gsap.utils.toArray(cardSelector, track) : [];
+
+    if (!cards.length) {
+        console.error(`Carousel elements not found: ${containerSelector}`);
         return;
     }
-    
-    // Only apply scroll effect for screens larger than 450px
-    if (window.innerWidth <= 450) {
-        // For small screens, just display the slides vertically without scroll effect
-        return;
+
+    let activeCard = null;
+
+    // Track position that puts a card in the middle of the screen
+    function centerX(card) {
+        const cardRect = card.getBoundingClientRect();
+        const cardCenter = cardRect.left + cardRect.width / 2 - gsap.getProperty(track, 'x');
+        return document.documentElement.clientWidth / 2 - cardCenter;
     }
 
-    gsap.registerPlugin(ScrollTrigger);
-    
-    const carousel = document.querySelector('.carousel');
-    const slides = document.querySelectorAll('.slide');
-    const scrollContainer = document.querySelector('.carousel-scroll-container');
-    
-    // Check if elements exist
-    if (!carousel || !slides.length || !scrollContainer) {
-        console.error('Required elements not found!');
-        return;
-    }
-    
-    // Set initial active slide
-    slides[0].classList.add('active');
-    
-    // Calculate total scrollable distance
-    const slideWidth = slides[0].offsetWidth;
-    const gap = 30;
-
-    // Function to calculate total scroll distance dynamically
-    function getTotalScrollDistance() {
-        let adjustment = window.innerWidth < 400 ? 50 : 20; // Reduce distance by 50px on small screens
-        return (slideWidth + gap) * (slides.length - 1) - adjustment;
+    // Track position for every card, starting with the first one centered
+    let positions = [];
+    function measure() {
+        positions = cards.map(centerX);
+        if (!activeCard) gsap.set(track, { x: positions[0] });
     }
 
-    // Adjust the initial position for smaller screens
-    function getStartPosition() {
-        return window.innerWidth < 400 ? "top 10%" : "top top"; 
+    // Highlight whichever card is closest to the middle
+    function updateActiveCard() {
+        const x = gsap.getProperty(track, 'x');
+        const closest = cards.reduce((best, card, i) =>
+            Math.abs(positions[i] - x) < Math.abs(positions[best] - x) ? i : best, 0);
+
+        if (cards[closest] === activeCard) return;
+        activeCard = cards[closest];
+        cards.forEach(card => card.classList.toggle('active', card === activeCard));
     }
 
-    function getInitialXPosition() {
-        return window.innerWidth < 400 ? 20 : 0; // Shifts left by 20px on small screens
-    }
-    
-    // Create the horizontal scroll animation
-    const tl = gsap.timeline({
+    measure();
+
+    const timeline = gsap.timeline({
+        defaults: { ease: 'sine.inOut' },
+        onUpdate: updateActiveCard,
         scrollTrigger: {
-            trigger: ".carousel-scroll-container",
-            start: getStartPosition(),
-            end: () => `+=${getTotalScrollDistance() + window.innerWidth}`,
-            scrub: 1,
-            pin: true,
-            anticipatePin: 1,
-            invalidateOnRefresh: true,  
-            fastScrollEnd: true,  
-            onUpdate: (self) => {
-                const progress = self.progress;
-                const activeIndex = Math.min(
-                    slides.length - 1, 
-                    Math.floor(progress * slides.length)
-                );
-                
-                // Update active class
-                slides.forEach((slide, index) => {
-                    slide.classList.toggle('active', index === activeIndex);
-                });
-            },
-            onEnter: () => {
-                document.body.style.overflow = 'auto';
-            },
-            onLeaveBack: () => {
-                document.body.style.overflow = 'auto';
-            },
-            markers: false 
+            trigger: container,
+            start: 'top top',
+            end: 'bottom bottom',
+            scrub: 0.6,
+            invalidateOnRefresh: true,
+            onRefreshInit: measure,
+            onRefresh: updateActiveCard
         }
     });
-    
-    tl.fromTo(carousel, 
-        { x: getInitialXPosition() }, // Adjusts starting position for small screens
-        { x: -getTotalScrollDistance(), ease: "none" }
-    );
-    
-    // Handle window resize
-    function handleResize() {
-        ScrollTrigger.refresh();
-    }
-    
-    // Debounced resize
-    let resizeTimeout;
-    window.addEventListener('resize', () => {
-        clearTimeout(resizeTimeout);
-        resizeTimeout = setTimeout(handleResize, 250);
-    });
-    
-    // Initial refresh
-    ScrollTrigger.refresh();
-});
 
-// SECOND SCROLL SLIDER
+    // Rest briefly on each card, then glide to the next one
+    cards.slice(1).forEach((card, i) => {
+        timeline.fromTo(track,
+            { x: () => positions[i] },
+            { x: () => positions[i + 1], duration: 1, immediateRender: i === 0 },
+            '+=0.35'
+        );
+    });
+    timeline.to({}, { duration: 0.35 });
+
+    updateActiveCard();
+
+    return () => {
+        gsap.set(track, { clearProps: 'transform' });
+        cards.forEach(card => card.classList.remove('active'));
+    };
+}
+
 document.addEventListener('DOMContentLoaded', function() {
     if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
         console.error('GSAP or ScrollTrigger not loaded!');
         return;
     }
-    
+
     gsap.registerPlugin(ScrollTrigger);
-    
-    requestAnimationFrame(function() {
-        const carousel = document.querySelector('.boxes-carousel');
-        const boxes = document.querySelectorAll('.box, .box_2');
-        const scrollContainer = document.querySelector('.box-carousel-scroll-container');
-        const section = document.getElementById('second-introduction');
-        
-        if (!carousel || !boxes.length || !scrollContainer || !section) {
-            console.error('Required elements not found!');
-            return;
-        }
-        
-        boxes[0].classList.add('active');
-        
-        // Adjust gap based on screen width
-        const gap = window.innerWidth <= 450 ? 90 : 120;
-        let totalScrollDistance = 0;
 
-        // Calculate total scrollable distance dynamically
-        boxes.forEach(box => {
-            totalScrollDistance += box.offsetWidth - gap;
-        });
-
-        // Function to get total scroll distance dynamically
-        function getTotalScrollDistance() {
-            return totalScrollDistance - (window.innerWidth <= 450 ? -65 : 0);
-        }
-
-        // Function to get start position dynamically based on screen width
-        function getStartPosition() {
-            return window.innerWidth <= 450 ? "top 15%" : "top top";
-        }
-
-        // Initial position for mobile screens
-        function getInitialXPosition() {
-            return window.innerWidth <= 450 ? -85 : 0;
-        }
-
-        // If the screen is 450px or smaller, do not apply scroll trigger
-        if (window.innerWidth <= 450) {
-            // Stack boxes vertically on smaller screens
-            gsap.set(carousel, { x: 0 });
-            carousel.style.display = 'block';
-            boxes.forEach(box => box.style.display = 'block');
-            return;
-        }
-
-        // Apply GSAP scroll effect for larger screens
-        const tl = gsap.timeline({
-            scrollTrigger: {
-                trigger: section,
-                start: getStartPosition(),
-                end: () => `+=${getTotalScrollDistance() + window.innerWidth * 0.8}`,
-                scrub: 1,
-                pin: scrollContainer,
-                anticipatePin: 1,
-                invalidateOnRefresh: true,  
-                fastScrollEnd: true,  
-                onUpdate: (self) => {
-                    const progress = self.progress;
-                    const activeIndex = Math.min(boxes.length - 1, Math.floor(progress * boxes.length));
-                    boxes.forEach((box, index) => {
-                        box.classList.toggle('active', index === activeIndex);
-                    });
-                },
-                markers: false 
-            }
-        });
-
-        tl.fromTo(carousel, 
-            { x: getInitialXPosition() }, 
-            { x: -getTotalScrollDistance(), ease: "none" }
-        );
-
-        // Refresh ScrollTrigger after a short delay
-        setTimeout(() => {
-            ScrollTrigger.refresh();
-        }, 100);
-
-        // Handle window resize
-        let resizeTimeout;
-        window.addEventListener('resize', () => {
-            clearTimeout(resizeTimeout);
-            resizeTimeout = setTimeout(() => {
-                // Kill any existing ScrollTriggers and refresh for new layout
-                ScrollTrigger.getAll().forEach(trigger => trigger.kill());
-                ScrollTrigger.refresh();
-            }, 250);
-        });
+    // Phones show the cards stacked (see base.css). matchMedia sets the sliders up and
+    // tears them down when the window crosses the breakpoint.
+    gsap.matchMedia().add('(min-width: 451px)', () => {
+        const cleanups = [
+            createScrollCarousel('.carousel-scroll-container', '.carousel', '.slide'),
+            createScrollCarousel('.box-carousel-scroll-container', '.boxes-carousel', '.box, .box_2')
+        ];
+        return () => cleanups.forEach(cleanup => cleanup && cleanup());
     });
+
+    // The chart and images get their height after loading, which moves everything below them.
+    // Re-measure whenever the page height changes (waits for a pause if the user is scrolling).
+    let pageHeight = document.body.offsetHeight;
+    new ResizeObserver(() => {
+        if (document.body.offsetHeight === pageHeight) return;
+        pageHeight = document.body.offsetHeight;
+        ScrollTrigger.refresh(true);
+    }).observe(document.body);
 });
 
   

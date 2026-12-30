@@ -813,7 +813,7 @@ button.selected {
 
 /* Main container that will trigger the scroll */
 .carousel-scroll-container {
-    height: 100vh;
+    height: 350vh; /* how long the cards stay on screen while scrolling */
     position: relative;
 }
 
@@ -855,7 +855,7 @@ button.selected {
     transform: scale(0.8);
     opacity: 0.8;
     filter: blur(1.5px);
-    transition: transform 0.3s ease, opacity 0.3s ease;
+    transition: transform 0.4s ease, opacity 0.4s ease, filter 0.4s ease;
 }
 
 .slide p {
@@ -867,7 +867,7 @@ button.selected {
 .slide.active {
     transform: scale(1); 
     opacity: 1;
-    filter: none;
+    filter: blur(0);
 }
 
 /* Optional progress indicator */
@@ -963,6 +963,7 @@ button.selected {
     }
 
     .box, .box_2 {
+        display: block !important;
         width: 90% !important;
         max-width: 600px;
         padding: 20px !important;
@@ -994,8 +995,7 @@ button.selected {
 
    .bar-chart {
         width: auto;
-        height: 60% !important;
-        max-height: 300px !important;
+        height: 300px !important;
         display: block;
         margin: 10px auto;
     }
@@ -1052,10 +1052,15 @@ button.selected {
 /* bar chart */
 .bar-chart {
     width: auto;
-    height: 70%;
-    max-height: 400px;
+    height: 400px;
     display: block;
     margin: 10px auto;
+}
+
+.bar-chart text {
+    font-size: 50px;
+    font-weight: 400;
+    text-anchor: middle;
 }
 
 /* box */
@@ -1074,7 +1079,7 @@ button.selected {
     transform: scale(0.8);
     opacity: 0.8;
     filter: blur(1.5px);
-    transition: transform 0.3s ease, opacity 0.3s ease;
+    transition: transform 0.4s ease, opacity 0.4s ease, filter 0.4s ease;
     flex: 0 0 auto; 
     margin: 0; 
 }
@@ -1085,6 +1090,7 @@ button.selected {
     justify-content: flex-start;
     align-items: flex-start; 
     width: 800px;
+    max-width: 90vw;
     background-color: var(--tennis-beige);
     border-radius: 8px;         
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
@@ -1097,7 +1103,7 @@ button.selected {
     transform: scale(0.8);
     opacity: 0.8;
     filter: blur(1.5px);
-    transition: transform 0.3s ease, opacity 0.3s ease;
+    transition: transform 0.4s ease, opacity 0.4s ease, filter 0.4s ease;
     flex: 0 0 auto; 
     margin: 0; 
 }
@@ -1139,14 +1145,14 @@ button.selected {
 
 .box.active, .box_2.active {
     transform: scale(1) !important;
-    filter: none !important;
+    filter: blur(0) !important;
     opacity: 1 !important;
 }
 
 
 /* Main container that will trigger the scroll */
 .box-carousel-scroll-container {
-    height: 100vh;
+    height: 350vh; /* how long the cards stay on screen while scrolling */
     position: relative;
 }
 
@@ -1162,7 +1168,8 @@ button.selected {
 }
 
 #comparison-chart {
-    height: 100vh;
+    min-height: 100vh;
+    display: flow-root; /* keeps the box margins inside this section */
 }
 
 #add-ranking-button {

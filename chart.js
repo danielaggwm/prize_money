@@ -482,3 +482,62 @@ d3.csv("tables/singles_slams.csv").then(data => {
 
     svg.select(".y-axis path").remove();  // Remove the axis line
 });
+
+
+// COMPARISON CHART: latest US Open winner vs. M15 / W15 winner (singles)
+Promise.all([
+    d3.csv("tables/singles_slams.csv"),
+    d3.csv("tables/Men_Prize_Money.csv"),
+    d3.csv("tables/Women_Prize_Money.csv")
+]).then(([slams, men, women]) => {
+    // Most recent year that has US Open amounts
+    const latest = d3.greatest(slams.filter(d => +d.us_open_women || +d.us_open_men), d => +d.year);
+    const usOpen = Math.max(+latest.us_open_women, +latest.us_open_men);
+
+    // Singles winner amount for a level, e.g. " $2,352.00 " -> 2352
+    const winnerPrize = (rows, category) => {
+        const row = rows.find(d => d.Category === category && d["Singles or Doubles"] === "Singles");
+        return +row.Winner.replace(/[^0-9.]/g, "");
+    };
+    // M15 and W15 pay slightly different amounts, so show the higher one
+    const entryLevel = Math.max(winnerPrize(men, "M15"), winnerPrize(women, "W15"));
+
+    // 5500000 -> $5.5M, 2352 -> $2.4K
+    const formatPrize = value => value >= 1000000
+        ? `$${+(value / 1000000).toFixed(1)}M`
+        : `$${+(value / 1000).toFixed(1)}K`;
+
+    const barWidth = 172;
+    const top = 57;
+    const bottom = 1153;
+    const minHeight = 43; // at true scale the small bar would be invisible
+
+    const barHeight = d3.scaleLinear()
+        .domain([0, usOpen])
+        .range([0, bottom - top]);
+
+    const bars = [
+        { value: usOpen, x: 0, color: "#ffffff" },
+        { value: entryLevel, x: 273, color: "#0fbeea" }
+    ].map(d => ({ ...d, height: Math.max(minHeight, barHeight(d.value)) }));
+
+    const svg = d3.select("#comparison-bars")
+        .attr("aria-label", `${latest.year} US Open singles winner: ${formatPrize(usOpen)}. M15 / W15 singles winner: ${formatPrize(entryLevel)}.`);
+
+    svg.selectAll("rect")
+        .data(bars)
+        .join("rect")
+        .attr("x", d => d.x)
+        .attr("y", d => bottom - d.height)
+        .attr("width", barWidth)
+        .attr("height", d => d.height)
+        .attr("rx", 18)
+        .attr("fill", d => d.color);
+
+    svg.selectAll("text")
+        .data(bars)
+        .join("text")
+        .attr("x", d => d.x + barWidth / 2)
+        .attr("y", d => bottom - d.height - 15)
+        .text(d => formatPrize(d.value));
+}).catch(error => console.error("Could not draw the comparison chart:", error));
